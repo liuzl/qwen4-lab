@@ -4,7 +4,7 @@ After=network-online.target
 
 [Service]
 Type=simple
-ExecStart=/home/zliu/src/seppia/build/sm121/seppia serve /home/zliu/models/Qwen4-35B-A3B-GGUF/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf --drafter dflash2 --drafter-path /home/zliu/models/Qwen4-35B-A3B-Dflash2 --ctx 262144 --quant kv=seal2 --embed-host on --host 0.0.0.0 --port 18102 --model-id qwen4-35b-a3b
+ExecStart=/home/zliu/src/seppia/build/sm121/seppia serve /home/zliu/models/Qwen4-35B-A3B-GGUF/UD-IQ4_XS/Qwen4-35B-A3B-UD-IQ4_XS-00001-of-00002.gguf --drafter dflash2 --drafter-path /home/zliu/models/Qwen4-35B-A3B-Dflash2 --ctx 1048576 --quant kv=seal2 --embed-host on --host 0.0.0.0 --port 18102 --model-id qwen4-35b-a3b
 Restart=on-failure
 RestartSec=5
 
