@@ -1,0 +1,3 @@
+{"model": "qwen4-35b-a3b", "ctx": 0, "out": 512, "conc": 1, "n": 8, "ok": 8, "errors": [], "prompt_tokens_med": 50.0, "ttft_med_s": 0.12, "ttft_max_s": 0.136, "decode_tok_s_per_req_med": 49.671, "agg_out_tok_s": 48.6, "wall_s": 84.3}
+{"model": "qwen4-35b-a3b", "ctx": 0, "out": 512, "conc": 4, "n": 8, "ok": 8, "errors": [], "prompt_tokens_med": 50.0, "ttft_med_s": 0.209, "ttft_max_s": 0.287, "decode_tok_s_per_req_med": 33.449, "agg_out_tok_s": 116.9, "wall_s": 35.0}
+{"model": "qwen4-35b-a3b", "ctx": 0, "out": 512, "conc": 8, "n": 8, "ok": 8, "errors": [], "prompt_tokens_med": 50.0, "ttft_med_s": 1.253, "ttft_max_s": 1.255, "decode_tok_s_per_req_med": 24.546, "agg_out_tok_s": 167.4, "wall_s": 24.5}

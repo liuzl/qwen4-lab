@@ -1,0 +1,1 @@
+{"model": "qwen4-35b-a3b", "ctx": 30000, "out": 512, "conc": 1, "n": 2, "ok": 2, "errors": [], "prompt_tokens_med": 57060.5, "ttft_med_s": 5.37, "ttft_max_s": 10.543, "decode_tok_s_per_req_med": 47.804, "agg_out_tok_s": 31.7, "wall_s": 32.3}

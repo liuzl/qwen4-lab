@@ -1,0 +1,65 @@
+{
+  "bench": "llm-serving-bench v3.3",
+  "model_id": "qwen4-35b-a3b",
+  "gpu_name": "NVIDIA GB10",
+  "max_ctx_tokens": 65536,
+  "bench_dir": "/home/zliu/.cache/llm-serving-bench",
+  "short": {
+    "categories": {
+      "mt_bench": {
+        "prompt_count": 2,
+        "decode_tok_s": 128.62560909049367,
+        "ttft_median_ms": 99.0597935,
+        "ttft_p90_ms": 106.619615,
+        "avg_tokens_per_verify": 2.8639455782312924
+      },
+      "translation": {
+        "prompt_count": 2,
+        "decode_tok_s": 143.1041796415388,
+        "ttft_median_ms": 85.3932245,
+        "ttft_p90_ms": 86.14611699999999,
+        "avg_tokens_per_verify": 3.638888888888889
+      },
+      "summarization": {
+        "prompt_count": 2,
+        "decode_tok_s": 119.42369131425907,
+        "ttft_median_ms": 212.749095,
+        "ttft_p90_ms": 219.823449,
+        "avg_tokens_per_verify": 2.7884615384615383
+      },
+      "qa": {
+        "prompt_count": 2,
+        "decode_tok_s": 109.66574345215932,
+        "ttft_median_ms": 75.50230350000001,
+        "ttft_p90_ms": 76.516958,
+        "avg_tokens_per_verify": 2.3612565445026177
+      },
+      "math_reasoning": {
+        "prompt_count": 2,
+        "decode_tok_s": 232.1438859449964,
+        "ttft_median_ms": 87.9768445,
+        "ttft_p90_ms": 88.873754,
+        "avg_tokens_per_verify": 6.16
+      },
+      "rag": {
+        "prompt_count": 2,
+        "decode_tok_s": 135.07176632691213,
+        "ttft_median_ms": 205.38170000000002,
+        "ttft_p90_ms": 213.26615700000002,
+        "avg_tokens_per_verify": 3.053892215568862
+      },
+      "code (HumanEval)": {
+        "prompt_count": 2,
+        "decode_tok_s": 263.68285948389297,
+        "ttft_median_ms": 114.69028800000001,
+        "ttft_p90_ms": 116.870389,
+        "avg_tokens_per_verify": 7.125
+      }
+    },
+    "total_prompts": 14,
+    "decode_tok_s": 139.6708854434565,
+    "ttft_median_ms": 99.0597935,
+    "ttft_p90_ms": 213.26615700000002,
+    "avg_tokens_per_verify": 3.2146529562982007
+  }
+}
