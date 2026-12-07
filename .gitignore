@@ -1,0 +1,12 @@
+# Weights, caches, and logs
+*.gguf
+*.safetensors
+*.bin
+*.pt
+*.log
+*.qcache
+__pycache__/
+.venv/
+.DS_Store
+artifacts/
+models/
