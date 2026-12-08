@@ -1,0 +1,218 @@
+[
+  {
+    "trial": "atomic1",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.3668,
+    "wall_s": 2.4336,
+    "decode_tps": 74.024,
+    "done": "DONE 153 29 361.5 2066.9 stop 63 87 0 59795 66624 0 0 0.0 29 0"
+  },
+  {
+    "trial": "atomic1",
+    "case": "code",
+    "phase": "first",
+    "ttft_s": 19.0458,
+    "wall_s": 21.8276,
+    "decode_tps": 69.015,
+    "done": "DONE 192 14996 19002.3 2782.0 length 87 101 0 61730 67064 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic1",
+    "case": "tar",
+    "phase": "first",
+    "ttft_s": 19.2356,
+    "wall_s": 21.4177,
+    "decode_tps": 76.528,
+    "done": "DONE 167 14996 19126.4 2182.2 stop 76 89 0 56396 58320 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic1",
+    "case": "code",
+    "phase": "repeat",
+    "ttft_s": 13.6855,
+    "wall_s": 16.0409,
+    "decode_tps": 81.504,
+    "done": "DONE 192 14996 13591.0 2355.7 length 90 99 0 63852 65440 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic1",
+    "case": "tar",
+    "phase": "repeat",
+    "ttft_s": 13.7253,
+    "wall_s": 15.6332,
+    "decode_tps": 81.761,
+    "done": "DONE 156 14996 13630.2 1908.0 stop 71 83 0 53323 54432 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic1",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.2524,
+    "wall_s": 2.9674,
+    "decode_tps": 70.716,
+    "done": "DONE 192 29 155.0 2715.1 length 86 104 0 70949 77312 0 0 0.0 29 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 1.9673,
+    "wall_s": 4.1349,
+    "decode_tps": 68.272,
+    "done": "DONE 148 29 1945.2 2167.8 stop 60 85 0 60035 65320 0 0 0.0 29 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "tar",
+    "phase": "first",
+    "ttft_s": 14.0307,
+    "wall_s": 16.2286,
+    "decode_tps": 87.352,
+    "done": "DONE 192 14996 13969.4 2198.0 length 84 106 0 64703 69648 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "code",
+    "phase": "first",
+    "ttft_s": 12.9657,
+    "wall_s": 14.754,
+    "decode_tps": 107.353,
+    "done": "DONE 192 14996 12864.7 1788.5 length 90 99 0 62555 65448 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "tar",
+    "phase": "repeat",
+    "ttft_s": 8.7059,
+    "wall_s": 10.2566,
+    "decode_tps": 105.738,
+    "done": "DONE 164 14996 8595.0 1551.0 stop 70 83 0 56035 57376 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "code",
+    "phase": "repeat",
+    "ttft_s": 7.8242,
+    "wall_s": 9.4399,
+    "decode_tps": 118.819,
+    "done": "DONE 192 14996 7732.2 1615.9 length 89 99 0 64012 65448 0 0 0.0 14996 0"
+  },
+  {
+    "trial": "atomic2",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.2473,
+    "wall_s": 1.7576,
+    "decode_tps": 107.897,
+    "done": "DONE 163 29 149.4 1510.7 stop 70 89 0 64997 67928 0 0 0.0 29 0"
+  },
+  {
+    "trial": "strata1",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.1665,
+    "wall_s": 2.0476,
+    "decode_tps": 86.007,
+    "done": "DONE 163 29 149.1 1895.2 stop 72 90 0 53098 57919 0 0 0.0 29 1 chunk=0 experts_streamed=0"
+  },
+  {
+    "trial": "strata1",
+    "case": "code",
+    "phase": "first",
+    "ttft_s": 24.5805,
+    "wall_s": 26.594,
+    "decode_tps": 94.829,
+    "done": "DONE 192 14996 24566.8 2024.7 length 91 108 0 60382 66875 0 0 0.0 14996 5 chunk=7498 experts_streamed=10866"
+  },
+  {
+    "trial": "strata1",
+    "case": "tar",
+    "phase": "first",
+    "ttft_s": 22.5346,
+    "wall_s": 24.1039,
+    "decode_tps": 101.873,
+    "done": "DONE 161 14996 22521.3 1580.4 stop 75 91 0 54356 56640 0 0 0.0 14996 0 chunk=7498 experts_streamed=10866"
+  },
+  {
+    "trial": "strata1",
+    "case": "code",
+    "phase": "repeat",
+    "ttft_s": 6.3288,
+    "wall_s": 8.3301,
+    "decode_tps": 95.432,
+    "done": "DONE 192 14996 6315.7 2011.9 length 93 114 0 66118 68159 0 0 0.0 14996 1 chunk=7498 experts_streamed=10866"
+  },
+  {
+    "trial": "strata1",
+    "case": "tar",
+    "phase": "repeat",
+    "ttft_s": 6.3474,
+    "wall_s": 7.8614,
+    "decode_tps": 92.489,
+    "done": "DONE 141 14996 6334.6 1524.5 stop 66 85 0 50084 51200 0 0 0.0 14996 0 chunk=7498 experts_streamed=10866"
+  },
+  {
+    "trial": "strata1",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.1403,
+    "wall_s": 1.6338,
+    "decode_tps": 94.202,
+    "done": "DONE 142 29 125.5 1507.4 stop 60 81 0 50643 52160 0 0 0.0 29 0 chunk=0 experts_streamed=0"
+  },
+  {
+    "trial": "strata2",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.3697,
+    "wall_s": 3.1237,
+    "decode_tps": 62.372,
+    "done": "DONE 173 29 347.0 2773.7 stop 73 99 0 58654 62871 0 0 0.0 29 809 chunk=0 experts_streamed=0"
+  },
+  {
+    "trial": "strata2",
+    "case": "tar",
+    "phase": "first",
+    "ttft_s": 28.6631,
+    "wall_s": 31.1522,
+    "decode_tps": 64.051,
+    "done": "DONE 160 14996 28652.0 2498.0 stop 75 96 0 53253 57197 0 0 0.0 14996 723 chunk=7498 experts_streamed=10872"
+  },
+  {
+    "trial": "strata2",
+    "case": "code",
+    "phase": "first",
+    "ttft_s": 22.2744,
+    "wall_s": 23.4295,
+    "decode_tps": 165.019,
+    "done": "DONE 192 14996 22264.1 1163.5 length 93 114 0 64311 67813 0 0 0.0 14996 347 chunk=7498 experts_streamed=10872"
+  },
+  {
+    "trial": "strata2",
+    "case": "tar",
+    "phase": "repeat",
+    "ttft_s": 2.9659,
+    "wall_s": 4.0494,
+    "decode_tps": 175.872,
+    "done": "DONE 192 14996 2955.8 1091.7 length 86 107 0 66380 68065 0 0 0.0 14996 95 chunk=7498 experts_streamed=10872"
+  },
+  {
+    "trial": "strata2",
+    "case": "code",
+    "phase": "repeat",
+    "ttft_s": 2.9836,
+    "wall_s": 4.0355,
+    "decode_tps": 181.132,
+    "done": "DONE 192 14996 2973.4 1060.0 length 91 108 0 65031 66760 0 0 0.0 14996 120 chunk=7498 experts_streamed=10872"
+  },
+  {
+    "trial": "strata2",
+    "case": "short",
+    "phase": "short",
+    "ttft_s": 0.1139,
+    "wall_s": 0.9716,
+    "decode_tps": 169.766,
+    "done": "DONE 147 29 105.1 865.9 stop 64 82 0 51114 52697 0 0 0.0 29 103 chunk=0 experts_streamed=0"
+  }
+]

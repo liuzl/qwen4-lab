@@ -4,6 +4,22 @@ Windows 11, RTX 4090 **Laptop** GPU, 16 GB VRAM, 32 GB system RAM, driver 596.49
 
 The first seppia v0.6.2 attempt stopped loading at layer 37 of 40 with 662 MiB host RAM available for pinned expert offload. llama.cpp b13059 served the same GGUF using memory-mapped PLE and a dynamic expert cache (46.58 tok/s on the original warm tuning request). Strata's CUDA 13 GGUF executable 0.1.75.1 used a converted trunk, the original second shard and a separate IQ4_NL MTP head.
 
+## Atomic vs Strata on the same UD-IQ4_XS weights
+
+Atomic returned the first token sooner on all four first reads of a code excerpt. Strata returned it sooner on all four rereads. Each row below gives the median of four requests per engine on the same laptop.
+
+| Input | Atomic TTFT (s) | Strata TTFT (s) | Atomic decode (tok/s) | Strata decode (tok/s) |
+|---|---:|---:|---:|---:|
+| First read of a 14,996-token file in the process | 16.54 | 23.56 | 81.94 | 98.35 |
+| Reread of that file in the same process | 11.20 | 4.66 | 93.75 | 135.65 |
+| Short Chinese question (29 tokens) | 0.31 | 0.15 | 72.37 | 90.10 |
+
+Atomic used [strata-poly at d4e2ec90f](https://github.com/AtomicBot-ai/atomic-engine/tree/d4e2ec90f87d777a64dcc22fd2f2c6f2330edfb8), built with CUDA 12.8 for sm_89 and q4_lite. It read the original Unsloth shards directly and used their embedded MTP head. Strata 0.1.75.1 used a trunk and an IQ4_NL draft head converted from the same first shard, with PLE mapped from the same second shard. SHA-256 of the first shard was `513d029c8c267ee07c9d6742dd9958629bb73d4046604524ce3a6734b813120c` (before the Dec 7 MTP update); the second was `419b93856e79a6f2338160d98d3b6b75042c57786af92c3010405b7b808dc4b4`.
+
+We started four processes sequentially: Atomic, Strata, Strata, Atomic. The first pair received `short,code,tar,code,tar,short`; the second pair received `short,tar,code,tar,code,short`. Each process had the GPU to itself. Both received the same frozen token IDs through their native pipes, with a 32,768-token limit, greedy decoding, seed 42 and at most 192 generated tokens. Atomic used `--window 2 --prompt-cache 0 --conversation-cache-mib 0`; Strata used the recipe below with MTP and `--spec 2 --prompt-cache 0`. TTFT starts at request submission after engine readiness. All 24 DONE records report zero reused prefix tokens.
+
+Across individual rereads, Atomic took 7.82–13.73 s and Strata took 2.97–6.35 s. First read denotes the first encounter in that process. The OS file cache was not flushed and GPU clocks and power were not fixed. Natural output lengths varied; this test measured latency and throughput and did not score answer quality. [Per-request measurements and engine DONE lines](../benchmarks/windows-4090-laptop/iq4-matched.json) · [Exact input text and token IDs](../benchmarks/windows-4090-laptop/inputs.json.gz).
+
 ## Same prompts, same order
 
 After a short Chinese warm-up question, each engine read two different CPython excerpts, then reread the first. Each code prompt contained 14,996 tokens. Greedy decoding, seed 42, maximum 192 output tokens, 32,768-token context. Times start after engine readiness. Strata's clock starts with prepared token IDs on a native pipe; llama.cpp's includes loopback HTTP and tokenization. Throughput comes from each engine's own timers.
