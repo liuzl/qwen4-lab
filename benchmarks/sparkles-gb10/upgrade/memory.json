@@ -1,0 +1,14 @@
+{
+  "base": {
+    "ready": 61107,
+    "completed": 37532
+  },
+  "lean": {
+    "ready": 61495,
+    "completed": 37920
+  },
+  "deferred": {
+    "ready": 61005,
+    "completed": 37431
+  }
+}

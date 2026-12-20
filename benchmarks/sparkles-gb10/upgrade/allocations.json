@@ -1,0 +1,78 @@
+{
+  "process_mib": {
+    "base": {
+      "ready": 61107,
+      "completed": 36938
+    },
+    "next": {
+      "ready": 62225,
+      "completed": 37841
+    },
+    "compat": {
+      "ready": 62142,
+      "completed": 37758
+    },
+    "noq2": {
+      "ready": 61585,
+      "completed": 37416
+    },
+    "both": {
+      "ready": 61502,
+      "completed": 37333
+    }
+  },
+  "allocation_delta_bytes": {
+    "1048576 &eng->d_nvfp4_bm_done": 1024,
+    "1048576 &eng->d_nvfp4_wsf_T_pool": 43515904,
+    "1048576 &eng->d_gdn_ring_flags": 1024,
+    "1048576 &eng->d_mtp_in": 4,
+    "1048576 &eng->d_batch_mtp_cycle": 4,
+    "1048576 &eng->d_df_gdn_rec_delta": 7864320,
+    "1048576 &eng->d_df_gdn_rec_k": 3932160,
+    "1048576 &eng->d_df_gdn_rec_decay": 61440,
+    "1048576 &eng->d_df_lazy_gdn": 16,
+    "1048576 &eng->d_df_gdn_saved_raw": 7864320,
+    "1048576 &eng->d_df_ple_saved_normed": 262144,
+    "1048576 &eng->d_df_vst": 68,
+    "1048576 &eng->d_df_sw_in": 4,
+    "1048576 &eng->d_df_tvst": 460,
+    "1048576 &eng->d_df_tree_sw_in": 36,
+    "1048576 (uint8_t**)&eng->d_df_tree_k": 20480,
+    "1048576 (uint8_t**)&eng->d_df_tree_v": 20480,
+    "1048576 &eng->d_df_tree_ks": 640,
+    "1048576 &eng->d_df_tree_vs": 640,
+    "1048576 &eng->d_df_tree_kbs": 2560,
+    "1048576 &eng->d_df_tree_vbs": 2560,
+    "1048576 &eng->d_df_tree_ik": 40960,
+    "1048576 &eng->d_batch_df_vst": 4,
+    "1048576 &eng->d_batch_df_sw_in": 4,
+    "1048576 eng->lm_head_q2.allocated_bytes": 223556096,
+    "1048576 df_gpu_bytes": 179320,
+    "32768 &eng->d_nvfp4_bm_done": 1024,
+    "32768 &eng->d_nvfp4_wsf_T_pool": 43515904,
+    "32768 &eng->d_gdn_ring_flags": 1024,
+    "32768 &eng->d_mtp_in": 4,
+    "32768 &eng->d_batch_mtp_cycle": 4,
+    "32768 &eng->d_df_gdn_rec_delta": 7864320,
+    "32768 &eng->d_df_gdn_rec_k": 3932160,
+    "32768 &eng->d_df_gdn_rec_decay": 61440,
+    "32768 &eng->d_df_lazy_gdn": 16,
+    "32768 &eng->d_df_gdn_saved_raw": 7864320,
+    "32768 &eng->d_df_ple_saved_normed": 262144,
+    "32768 &eng->d_df_vst": 68,
+    "32768 &eng->d_df_sw_in": 4,
+    "32768 &eng->d_df_tvst": 460,
+    "32768 &eng->d_df_tree_sw_in": 36,
+    "32768 (uint8_t**)&eng->d_df_tree_k": 20480,
+    "32768 (uint8_t**)&eng->d_df_tree_v": 20480,
+    "32768 &eng->d_df_tree_ks": 640,
+    "32768 &eng->d_df_tree_vs": 640,
+    "32768 &eng->d_df_tree_kbs": 2560,
+    "32768 &eng->d_df_tree_vbs": 2560,
+    "32768 &eng->d_df_tree_ik": 40960,
+    "32768 &eng->d_batch_df_vst": 4,
+    "32768 &eng->d_batch_df_sw_in": 4,
+    "32768 eng->lm_head_q2.allocated_bytes": 223556096,
+    "32768 df_gpu_bytes": 173272
+  }
+}

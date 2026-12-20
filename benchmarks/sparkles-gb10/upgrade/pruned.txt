@@ -1,0 +1,7 @@
+&eng->d_pruned_mu 8192
+&eng->d_pruned_plane01 127139840
+&eng->d_pruned_plane2 63569920
+&eng->d_pruned_plane3 63569920
+&eng->d_pruned_meta01 3973120
+&eng->d_pruned_meta23 3973120
+&eng->d_pruned_r2_wn 1986560
