@@ -1,0 +1,140 @@
+{
+  "order": [
+    {
+      "case": "R-0-second",
+      "token": 283,
+      "route": 218,
+      "emission": 229,
+      "at": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "R-1-second",
+      "token": 283,
+      "route": 218,
+      "emission": 229,
+      "at": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "D-0-second",
+      "token": 283,
+      "route": 218,
+      "emission": 229,
+      "at": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    },
+    {
+      "case": "D-1-second",
+      "token": 283,
+      "route": 218,
+      "emission": 229,
+      "at": [
+        [
+          2,
+          1
+        ],
+        [
+          3,
+          1
+        ]
+      ]
+    }
+  ],
+  "screen": {
+    "base": {
+      "candidate_matches": 6,
+      "release_matches": 6,
+      "dual": 0,
+      "median_pair_tps": 230.06
+    },
+    "rotate": {
+      "candidate_matches": 2,
+      "release_matches": 0,
+      "dual": 0,
+      "median_pair_tps": 258.54
+    },
+    "batch": {
+      "candidate_matches": 2,
+      "release_matches": 0,
+      "dual": 6,
+      "median_pair_tps": 304.54
+    },
+    "fixed": {
+      "candidate_matches": 0,
+      "release_matches": 0,
+      "dual": 6,
+      "median_pair_tps": 315.55
+    }
+  },
+  "instrumented": {
+    "base": {
+      "requests": 36,
+      "matching": 36,
+      "tps": [
+        231.59,
+        231.11
+      ],
+      "dual_samples": 0,
+      "peer_jobs": [
+        0,
+        0
+      ],
+      "first_ms": 1322.072,
+      "first_max_ms": 2045.959,
+      "gap_max_ms": 156.908,
+      "decision_matches": 24,
+      "decision_max_ms": 156.233
+    },
+    "peer": {
+      "requests": 36,
+      "matching": 36,
+      "tps": [
+        257.12,
+        261.64
+      ],
+      "dual_samples": 984,
+      "peer_jobs": [
+        7,
+        7
+      ],
+      "first_ms": 55.691,
+      "first_max_ms": 90.23,
+      "gap_max_ms": 253.902,
+      "decision_matches": 24,
+      "decision_max_ms": 239.005
+    }
+  },
+  "memory": {
+    "previous_idle_mib": 82055,
+    "previous_ready_mib": 82012,
+    "elastic_ready_mib": 61107,
+    "live_idle_mib": 36969,
+    "live_warm_mib": 61149,
+    "live_wake_ms": 3195.31
+  }
+}
