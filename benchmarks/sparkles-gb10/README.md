@@ -47,3 +47,13 @@ python3 scripts/sparkles.py mixed
 ```
 
 [decisions.json](decisions.json) contains the 12 synthetic Chinese states, ordered criteria, token counts and reference hashes. Digests use SHA-256 of Python's `json.dumps(value, sort_keys=True).encode()` on the returned text string or the complete answers object. An exact match measures repeatability against a prior run. No request triggers a purchase or any other external action. Differences in a local build should be investigated before drawing performance conclusions.
+
+## Render the figures
+
+Run `python3 scripts/plot_sparkles.py` from the repository root with
+`rsvg-convert` on PATH. It reads the saved observations and trial records.
+Use Helvetica Neue, Menlo and Hiragino Sans GB or metric-compatible fonts
+with Chinese coverage. Font substitution can change text width.
+The [mobile timeline](figures/token-283-mobile.png) and
+[stacked latency chart](figures/deadlines-mobile.png) use the same data as
+the wide versions. The paired bars show consecutive runs in submission order.
