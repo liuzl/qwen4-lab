@@ -1,0 +1,4 @@
+# Preserve byte-level audit inputs in Windows checkouts.
+benchmarks/splash-numerical-drift/*.json text eol=lf
+benchmarks/splash-numerical-drift/*.csv text eol=lf
+benchmarks/strata-laptop-256k/*.json text eol=lf

@@ -19,6 +19,8 @@ python3 -SOB scripts/decision-regression.py record --port 18082 on.json
 python3 -SOB scripts/decision-regression.py compare off.json on.json
 ```
 
+Capture format v2 preserves the order of cases, questions and nested choice labels in the input digest. Output hashes still sort object keys. Re-record v1 captures before comparing because their digest lost slot order. For the bundled captures, we recomputed only the input metadata from the original examples file and retained both recorded answers.
+
 Each case receives its own random salt. The second call reuses that salt. Both scoring calls start from zero. The tool checks the same input set and model alias, reports replay mismatches separately, and exits 1 on any observed difference. It compares parsed answers, excluding usage. It cannot inspect server configuration or prove that rendering was identical. Pin weights, templates, server settings and code independently.
 
 For a dry comparison use the two captures in [benchmarks/splash-numerical-drift](../benchmarks/splash-numerical-drift/README.md). We observed full differences for all three examples, no action or threshold differences, and no replay failures. The public example set is deliberately small. To add cases, pass a JSON object like examples.json via --cases. Keep action as a choice and permit as a noul question.

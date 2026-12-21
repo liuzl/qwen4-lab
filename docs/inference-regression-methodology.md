@@ -1,5 +1,7 @@
 # How to test a local inference upgrade
 
+[Open the checklist](inference-upgrade-checklist.md) · [Download Markdown](https://raw.githubusercontent.com/liuzl/qwen4-lab/main/docs/inference-upgrade-checklist.md)
+
 Start with a specific failure your user could notice. A booking assistant that crosses a permission threshold, a missing line in a long document and a slow first response require different evidence. Write down the reference behavior and the release decision before collecting timings.
 
 ## 1. Freeze the comparison
@@ -10,7 +12,7 @@ Use synthetic cases with stable IDs. Store raw outputs locally. Share the minimu
 
 ## 2. Compare four responses per case
 
-Call each build twice with the same case and a fresh salt per pair. Separate these comparisons.
+Keep option order in the input fingerprint. Reordering a JSON object can change which answer slot a label occupies. Call each build twice with the same case and a fresh salt per pair. Separate these comparisons.
 
 | Check | Evidence | Example of a failure |
 |---|---|---|

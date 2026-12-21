@@ -1,0 +1,10 @@
+{
+  "splash-numerical-drift/cases.csv": "025fe1f21ae75483eea894ba96226b044c8d978bbbee016adf4e3283da602bdf",
+  "splash-numerical-drift/comparison.json": "e42b69ee58b9dcc0e4da85b2186a453ba88ca5e2816b194d46fc2950d86c858b",
+  "splash-numerical-drift/examples.json": "4da6f4c7a6c948692320a0cb9b4d08b272306c78d8a47df9da3e6caa4bd54f61",
+  "splash-numerical-drift/long.json": "1402365243ae519e50399a78d0bb19f0ad30e73a9c1f943c13ce4f978631e6fe",
+  "splash-numerical-drift/off.json": "fce48cc7803a45d852b1c746d2ba72bac75efcb642c523f11c0ef2f2ea9592ed",
+  "splash-numerical-drift/on.json": "0b1ba855df2e36d0a0f69fa5a938426892667bf824129acdb425e47a72734ece",
+  "strata-laptop-256k/retrieval.json": "edd67ab54809771292a16da8073371757963c1d7852c442a45ae11c4041e4cc0",
+  "strata-laptop-256k/runs.json": "01684adb3640bc1f739052494d778a7784623754a6c31d72068b97c767be913e"
+}

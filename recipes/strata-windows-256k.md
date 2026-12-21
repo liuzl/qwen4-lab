@@ -28,3 +28,34 @@ python scripts/long-context-retrieval.py --tools "$env:STRATA_SRC/terminal/tools
 The script imports the tokenizer from the supplied trusted checkout. It inserts fresh random IDs at source token offsets 2,500, 129,000 and 255,000, requests 256 output tokens at temperature zero with thinking disabled, and verifies the response. Python library contents and template versions affect length. Start a fresh server for a cold trial. Missing cache metrics, positive reuse, fewer than 261,000 reported input tokens in the full trial, an incomplete stream or a wrong answer all fail the check. The script only reports the outcome and counts. It does not collect system telemetry.
 
 For native timing use [windows-replay.py](../scripts/windows-replay.py) with --order short,code,code,short and the same load arguments after --, adding --prompt-cache 0. Stop the HTTP instance first. For the fixed-length control use --order short,short,short,short --limit 96. Verify the generated counts because EOS can end a request early.
+
+## Rebuild the native timing table
+
+In PowerShell 7, use a separate directory for JSONL output. Set STRATA_OLD and STRATA_NEW to absolute executable paths and set the weight paths below. Run from the lab root with the HTTP instance stopped. Keep stderr out of the JSONL files.
+
+```powershell
+$ErrorActionPreference = 'Stop'
+$env:STRATA_ARENA_RAM_WAIT_S = '0'
+$load = @('--pack',$env:PACK,'--native',$env:TRUNK,'--native-dense-gguf',$env:TRUNK,
+          '--ple-gguf',$env:SHARD2,'--expert-profile',$env:PROFILE,'--expert-cache','auto',
+          '--ple-io','mmap','--gpu','0','--kv','int8','--max-context','262144',
+          '--kv-grow','--mtp',$env:MTP_DIR,'--spec','2','--vram-reserve-mib','768',
+          '--prefill','auto','--prompt-cache','0')
+$dir = New-Item -ItemType Directory -Path (Join-Path $env:TEMP ([guid]::NewGuid().ToString()))
+foreach ($id in 'oldA','newA','newB','oldB','newC','oldC','oldD','newD') {
+    $exe = if ($id.StartsWith('old')) { $env:STRATA_OLD } else { $env:STRATA_NEW }
+    $order = if ($id -match '[CD]$') { 'short,short,short,short' } else { 'short,code,code,short' }
+    $limit = if ($id -match '[CD]$') { 96 } else { 192 }
+    python scripts/windows-replay.py --strata $exe --order $order --limit $limit -- @load > "$dir/$id.jsonl"
+    if ($LASTEXITCODE) { throw "Failed trial $id" }
+    Start-Sleep -Seconds 3
+}
+foreach ($side in 'old','new') {
+    $files = 'A','B','C','D' | ForEach-Object { "$dir/$side$_.jsonl" }
+    Write-Output $side
+    python scripts/windows-replay.py --summary @files
+    if ($LASTEXITCODE) { throw "Invalid timing records for $side" }
+}
+```
+
+Supply captures from one engine version at a time. The table reports the median of ready_s + elapsed_s for the first request of each process. ready_s starts immediately before spawning Strata and ends at READY. elapsed_s runs from GEN to DONE. ttft stops at the first token. Decode rates use the engine's generated token count and decode milliseconds. The fixed-length group rejects early stops. For archived observations run `python -SOB scripts/audit-upgrades.py`.

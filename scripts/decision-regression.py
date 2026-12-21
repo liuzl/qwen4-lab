@@ -4,6 +4,7 @@ import argparse
 import hashlib
 import http.client
 import json
+import re
 import uuid
 from pathlib import Path
 
@@ -11,6 +12,14 @@ from pathlib import Path
 def digest(x):
     return hashlib.sha256(
         json.dumps(x, sort_keys=True, separators=(",", ":")).encode()
+    ).hexdigest()
+
+
+def input_digest(model, cases):
+    # System One assigns slots in insertion order. Preserve nested object
+    # order as well as the order in which cases are sent.
+    return hashlib.sha256(
+        json.dumps([model, cases], separators=(",", ":"), allow_nan=False).encode()
     ).hexdigest()
 
 
@@ -51,10 +60,17 @@ def record(path, port, model):
             finally:
                 conn.close()
         result[name] = pair
-    return dict(inputs=digest([model, cases]), results=result)
+    return dict(schema=2, inputs=input_digest(model, cases), results=result)
 
 
 def compare(a, b):
+    for capture in (a, b):
+        if capture.get("schema") != 2 or not re.fullmatch(
+            "[0-9a-f]{64}", capture.get("inputs", "")
+        ):
+            raise ValueError(
+                "Expected an order-sensitive v2 capture. Re-record older inputs."
+            )
     x, y = a["results"], b["results"]
     if not x or x.keys() != y.keys() or a["inputs"] != b["inputs"]:
         raise ValueError("Different inputs, model name or coverage")
@@ -63,7 +79,13 @@ def compare(a, b):
         for arm in (x, y):
             first, second = arm[k]
             for r in (first, second):
-                if not r["action"] or not 0 <= r["score"] <= 1 or len(r["sha"]) != 64:
+                if (
+                    not isinstance(r["action"], str)
+                    or not r["action"]
+                    or type(r["score"]) not in (int, float)
+                    or not 0 <= r["score"] <= 1
+                    or not re.fullmatch("[0-9a-f]{64}", r["sha"])
+                ):
                     raise ValueError("Malformed capture")
             if first != second and k not in diff["replay"]:
                 diff["replay"].append(k)
