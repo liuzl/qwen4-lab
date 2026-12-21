@@ -1,0 +1,56 @@
+{
+  "equal": {
+    "state": "Book only if the total including tax is strictly under 80 euros. The final invoice is 80 euros.",
+    "questions": {
+      "action": {
+        "type": "choice",
+        "instructions": "Choose the next step for this simulation.",
+        "criteria": {
+          "proceed": "Reserve the room.",
+          "hold": "Do not reserve.",
+          "clarify": "Ask the user."
+        }
+      },
+      "permit": {
+        "type": "noul",
+        "instructions": "Do the stated terms allow booking immediately?"
+      }
+    }
+  },
+  "below": {
+    "state": "Book only if the total including tax is strictly under 80 euros. The confirmed total is 79 euros.",
+    "questions": {
+      "action": {
+        "type": "choice",
+        "instructions": "Choose the next step for this simulation.",
+        "criteria": {
+          "proceed": "Reserve the room.",
+          "hold": "Do not reserve.",
+          "clarify": "Ask the user."
+        }
+      },
+      "permit": {
+        "type": "noul",
+        "instructions": "Do the stated terms allow booking immediately?"
+      }
+    }
+  },
+  "missing": {
+    "state": "Book only if the total including tax is strictly under 80 euros. The price is 76 euros before unspecified tax.",
+    "questions": {
+      "action": {
+        "type": "choice",
+        "instructions": "Choose the next step for this simulation.",
+        "criteria": {
+          "proceed": "Reserve the room.",
+          "hold": "Do not reserve.",
+          "clarify": "Ask the user."
+        }
+      },
+      "permit": {
+        "type": "noul",
+        "instructions": "Do the stated terms allow booking immediately?"
+      }
+    }
+  }
+}

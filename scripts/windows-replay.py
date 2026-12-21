@@ -63,9 +63,12 @@ def main():
     group = parser.add_mutually_exclusive_group(required=True)
     group.add_argument("--base", help="llama.cpp loopback URL")
     group.add_argument("--strata", type=Path, help="Strata executable")
+    parser.add_argument("--limit", type=int, help="override the maximum generated tokens per request")
     parser.add_argument("--order", default="short,code,tar,code,short")
     parser.add_argument("engine_args", nargs=argparse.REMAINDER, help="after --, pass Strata load flags")
     args = parser.parse_args()
+    if args.limit is not None and args.limit <= 0:
+        parser.error("--limit must be positive")
     with gzip.open(DATA, "rt", encoding="utf-8") as stream:
         samples = json.load(stream)
     order = args.order.split(",")
@@ -84,7 +87,7 @@ def main():
                 pass
         for case in order:
             sample = samples[case]
-            limit = 48 if case == "100k" else 192
+            limit = args.limit or (48 if case == "100k" else 192)
             result = run_pipe(proc, sample, limit) if proc else run_http(args.base, sample, limit)
             print(json.dumps(dict(case=case, input_tokens=len(sample["ids"]), **result)), flush=True)
     finally:

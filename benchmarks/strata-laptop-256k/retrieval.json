@@ -1,0 +1,35 @@
+{
+  "short": {
+    "kind": "long",
+    "seconds": 110.156,
+    "tokens": 100011,
+    "out": 11
+  },
+  "near": {
+    "kind": "near_limit",
+    "tokens": 261652,
+    "out": 27,
+    "cached": 0,
+    "exact": true,
+    "done": true,
+    "seconds": 193.266,
+    "min_free_mib": 3975,
+    "min_commit_mib": 286
+  },
+  "responses": [
+    true,
+    true
+  ],
+  "kv_cells": [
+    16384,
+    262144
+  ],
+  "kv_gib": [
+    0.21,
+    2.84
+  ],
+  "expert_slots": [
+    5760,
+    4107
+  ]
+}

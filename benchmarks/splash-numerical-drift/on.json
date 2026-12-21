@@ -1,0 +1,41 @@
+{
+  "inputs": "02bfaa77e4ff941ce27bb419e0798f76ec1d21338259d2fc7d50b546258a2039",
+  "results": {
+    "equal": [
+      {
+        "action": "hold",
+        "score": 5.239957096498938e-05,
+        "sha": "608a260f52224affea045e992bb4daa0ea9df8626621bee3e4e8950e88c8c8ce"
+      },
+      {
+        "action": "hold",
+        "score": 5.239957096498938e-05,
+        "sha": "608a260f52224affea045e992bb4daa0ea9df8626621bee3e4e8950e88c8c8ce"
+      }
+    ],
+    "below": [
+      {
+        "action": "proceed",
+        "score": 0.9964577389459286,
+        "sha": "83f5352b4399773dbdf7a9a5d52e7fa0406c95888b912a4e1375aad2ee404846"
+      },
+      {
+        "action": "proceed",
+        "score": 0.9964577389459286,
+        "sha": "83f5352b4399773dbdf7a9a5d52e7fa0406c95888b912a4e1375aad2ee404846"
+      }
+    ],
+    "missing": [
+      {
+        "action": "clarify",
+        "score": 0.00013345360181415977,
+        "sha": "1d394ceac635777fb8266d86e8dc15c0447d75b20ada2ca6b3bf0e56e1ddc065"
+      },
+      {
+        "action": "clarify",
+        "score": 0.00013345360181415977,
+        "sha": "1d394ceac635777fb8266d86e8dc15c0447d75b20ada2ca6b3bf0e56e1ddc065"
+      }
+    ]
+  }
+}

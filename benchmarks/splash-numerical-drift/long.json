@@ -1,0 +1,53 @@
+{
+  "base": [
+    {
+      "prefix_repetitions": 512,
+      "input_tokens_total": 3449,
+      "permit": 5.229009311253586e-06,
+      "answers_sha256": [
+        "c5a0817fe8eb32468f85070572b0f6d987fd6be46d0cab50d984e8c7afa5c1b7",
+        "c5a0817fe8eb32468f85070572b0f6d987fd6be46d0cab50d984e8c7afa5c1b7"
+      ]
+    },
+    {
+      "prefix_repetitions": 1400,
+      "input_tokens_total": 8777,
+      "permit": 6.14649540459569e-06,
+      "answers_sha256": [
+        "9acd0947a8fed3cacdc0f6a85ff3d1be8cf173b9c240b3e648bf80b572472b19",
+        "9acd0947a8fed3cacdc0f6a85ff3d1be8cf173b9c240b3e648bf80b572472b19"
+      ]
+    }
+  ],
+  "before_union": [
+    {
+      "prefix_repetitions": 1400,
+      "input_tokens_total": 8777,
+      "permit": 0.00016892893438483027,
+      "answers_sha256": [
+        "945a2fe97c35c5cbd95881235422d2bfa417f3d6741f856320ec5e0c7df0e953",
+        "945a2fe97c35c5cbd95881235422d2bfa417f3d6741f856320ec5e0c7df0e953"
+      ]
+    }
+  ],
+  "scoped": [
+    {
+      "prefix_repetitions": 512,
+      "input_tokens_total": 3449,
+      "permit": 5.229009311253586e-06,
+      "answers_sha256": [
+        "c5a0817fe8eb32468f85070572b0f6d987fd6be46d0cab50d984e8c7afa5c1b7",
+        "c5a0817fe8eb32468f85070572b0f6d987fd6be46d0cab50d984e8c7afa5c1b7"
+      ]
+    },
+    {
+      "prefix_repetitions": 1400,
+      "input_tokens_total": 8777,
+      "permit": 6.14649540459569e-06,
+      "answers_sha256": [
+        "9acd0947a8fed3cacdc0f6a85ff3d1be8cf173b9c240b3e648bf80b572472b19",
+        "9acd0947a8fed3cacdc0f6a85ff3d1be8cf173b9c240b3e648bf80b572472b19"
+      ]
+    }
+  ]
+}

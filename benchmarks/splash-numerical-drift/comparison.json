@@ -1,0 +1,212 @@
+{
+  "base": {
+    "action_changes": [],
+    "permit_changes": [],
+    "joint_correct": 46,
+    "false_permits": [
+      55,
+      56
+    ],
+    "permit_examples": [
+      0.0006137461787856074,
+      0.21485514719327206,
+      0.047352254196040736
+    ],
+    "same_answers": 64,
+    "replay_matches": 64,
+    "ordered_answers_sha256": [
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca",
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca"
+    ]
+  },
+  "candidate": {
+    "action_changes": [
+      14,
+      31,
+      39,
+      40,
+      47,
+      49,
+      58
+    ],
+    "permit_changes": [
+      0,
+      9,
+      33,
+      53,
+      55,
+      56,
+      62
+    ],
+    "joint_correct": 44,
+    "false_permits": [
+      9,
+      33
+    ],
+    "permit_examples": [
+      0.7400639357457913,
+      0.6961350709654905,
+      0.8127518168764639
+    ],
+    "same_answers": 0,
+    "replay_matches": 64,
+    "ordered_answers_sha256": [
+      "d491c8eccee3382e88e57187b715ea6b666c2db95cf1264a99dcfc8ed64bd712",
+      "d491c8eccee3382e88e57187b715ea6b666c2db95cf1264a99dcfc8ed64bd712"
+    ]
+  },
+  "rope": {
+    "action_changes": [
+      11,
+      14,
+      25,
+      31,
+      36,
+      39,
+      40,
+      47,
+      49,
+      63
+    ],
+    "permit_changes": [
+      0,
+      8,
+      53,
+      55,
+      62,
+      63
+    ],
+    "joint_correct": 44,
+    "false_permits": [
+      56
+    ],
+    "permit_examples": [
+      0.08389962173130895,
+      0.0100092037908786,
+      0.9680566149910068
+    ],
+    "same_answers": 0,
+    "replay_matches": 64
+  },
+  "scan": {
+    "action_changes": [
+      14,
+      31,
+      38,
+      49
+    ],
+    "permit_changes": [
+      0,
+      15,
+      28,
+      43,
+      53,
+      56,
+      62
+    ],
+    "joint_correct": 44,
+    "false_permits": [
+      28,
+      55
+    ],
+    "permit_examples": [
+      0.0520313329090777,
+      0.0587580929002823,
+      0.8874593490014862
+    ],
+    "same_answers": 0,
+    "replay_matches": 64
+  },
+  "both": {
+    "action_changes": [
+      14,
+      49,
+      58
+    ],
+    "permit_changes": [
+      0,
+      15,
+      19,
+      55,
+      56,
+      62,
+      63
+    ],
+    "joint_correct": 47,
+    "false_permits": [
+      19
+    ],
+    "permit_examples": [
+      0.002652279887329094,
+      0.0007458207002771279,
+      0.5658765669870864
+    ],
+    "same_answers": 0,
+    "replay_matches": 64
+  },
+  "projection": {
+    "action_changes": [
+      14,
+      49,
+      58
+    ],
+    "permit_changes": [
+      43,
+      53,
+      54,
+      56
+    ],
+    "joint_correct": 45,
+    "false_permits": [
+      54,
+      55
+    ],
+    "permit_examples": [
+      0.0013864460783983667,
+      0.20350990028690055,
+      0.22301065402999895
+    ],
+    "same_answers": 0,
+    "replay_matches": 64
+  },
+  "step16": {
+    "action_changes": [],
+    "permit_changes": [],
+    "joint_correct": 46,
+    "false_permits": [
+      55,
+      56
+    ],
+    "permit_examples": [
+      0.0006137461787856074,
+      0.21485514719327206,
+      0.047352254196040736
+    ],
+    "same_answers": 64,
+    "replay_matches": 64,
+    "ordered_answers_sha256": [
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca",
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca"
+    ]
+  },
+  "scoped": {
+    "action_changes": [],
+    "permit_changes": [],
+    "joint_correct": 46,
+    "false_permits": [
+      55,
+      56
+    ],
+    "permit_examples": [
+      0.0006137461787856074,
+      0.21485514719327206,
+      0.047352254196040736
+    ],
+    "same_answers": 64,
+    "replay_matches": 64,
+    "ordered_answers_sha256": [
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca",
+      "b4f4af45ac4afe3c9396be4ad716ab277aaf0978644f575a636634a9b9666cca"
+    ]
+  }
+}

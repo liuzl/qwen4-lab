@@ -1,0 +1,386 @@
+{
+  "oldA": {
+    "version": "0.1.75.1",
+    "ram_gib": 3.13,
+    "slots": 5774,
+    "ready_s": 23.653,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 168,
+        "reused": 0,
+        "decode_ms": 3726.6,
+        "ttft_s": 0.96,
+        "elapsed_s": 4.6617,
+        "output_sha256": "d7cd97df6c868dea9b0b4562b97e057de57a0e322feeb0283d484c16b685b0d3",
+        "free_vram_mib": 131
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 3990.8,
+        "ttft_s": 29.4193,
+        "elapsed_s": 33.3845,
+        "output_sha256": "ebddae0dd0c247741544be021ee8d1cdc61ff36172328535409cae05bcd84359",
+        "free_vram_mib": 131
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 2338.3,
+        "ttft_s": 8.1602,
+        "elapsed_s": 10.4822,
+        "output_sha256": "ccd7904f92c3ef7d654c49c399edf2a540368db3db70b97735a4497c9a333f2b",
+        "free_vram_mib": 131
+      },
+      {
+        "prompt": 29,
+        "generated": 174,
+        "reused": 0,
+        "decode_ms": 2233.8,
+        "ttft_s": 0.3647,
+        "elapsed_s": 2.5855,
+        "output_sha256": "05bc033973bbbbba250c78b1bc948a2149db71a7a8ffca1cb9ef2c3742bd12b7",
+        "free_vram_mib": 131
+      }
+    ]
+  },
+  "newA": {
+    "version": "0.1.84",
+    "ram_gib": 3.15,
+    "slots": 5760,
+    "ready_s": 19.536,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 141,
+        "reused": 0,
+        "decode_ms": 3491.5,
+        "ttft_s": 1.0052,
+        "elapsed_s": 4.4647,
+        "output_sha256": "440d3010acc0456309d757d52e608ac6d47eeed436dd77d7fd26c8a664dcd4de",
+        "free_vram_mib": 137
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 3945.4,
+        "ttft_s": 7.9062,
+        "elapsed_s": 11.8204,
+        "output_sha256": "bc98d9eac2fc8487c5b3ca50023c7ffea3245e4ec78b9c36d74d4ada8288f068",
+        "free_vram_mib": 137
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 2420.2,
+        "ttft_s": 7.5587,
+        "elapsed_s": 9.9584,
+        "output_sha256": "ebddae0dd0c247741544be021ee8d1cdc61ff36172328535409cae05bcd84359",
+        "free_vram_mib": 137
+      },
+      {
+        "prompt": 29,
+        "generated": 144,
+        "reused": 0,
+        "decode_ms": 1853.8,
+        "ttft_s": 0.3682,
+        "elapsed_s": 2.2067,
+        "output_sha256": "fbf5a780fc0cb9751614ea791b57991177c4a99886ce0a796019d1cb248859a3",
+        "free_vram_mib": 137
+      }
+    ]
+  },
+  "newB": {
+    "version": "0.1.84",
+    "ram_gib": 3.25,
+    "slots": 5760,
+    "ready_s": 18.936,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 141,
+        "reused": 0,
+        "decode_ms": 3524.8,
+        "ttft_s": 0.9419,
+        "elapsed_s": 4.4381,
+        "output_sha256": "440d3010acc0456309d757d52e608ac6d47eeed436dd77d7fd26c8a664dcd4de",
+        "free_vram_mib": 146
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 3865.2,
+        "ttft_s": 7.9823,
+        "elapsed_s": 11.818,
+        "output_sha256": "bc98d9eac2fc8487c5b3ca50023c7ffea3245e4ec78b9c36d74d4ada8288f068",
+        "free_vram_mib": 146
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 2405.2,
+        "ttft_s": 7.8027,
+        "elapsed_s": 10.1879,
+        "output_sha256": "ebddae0dd0c247741544be021ee8d1cdc61ff36172328535409cae05bcd84359",
+        "free_vram_mib": 146
+      },
+      {
+        "prompt": 29,
+        "generated": 144,
+        "reused": 0,
+        "decode_ms": 1882.4,
+        "ttft_s": 0.3659,
+        "elapsed_s": 2.2279,
+        "output_sha256": "fbf5a780fc0cb9751614ea791b57991177c4a99886ce0a796019d1cb248859a3",
+        "free_vram_mib": 146
+      }
+    ]
+  },
+  "oldB": {
+    "version": "0.1.75.1",
+    "ram_gib": 3.29,
+    "slots": 5774,
+    "ready_s": 18.516,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 162,
+        "reused": 0,
+        "decode_ms": 3643.4,
+        "ttft_s": 0.9436,
+        "elapsed_s": 4.5629,
+        "output_sha256": "a9c7d0dd8cc86f5d47e5f67b5d9442aeb6422192c749eb68cb82c1c6c9407ca5",
+        "free_vram_mib": 154
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 3754.0,
+        "ttft_s": 8.4289,
+        "elapsed_s": 12.1551,
+        "output_sha256": "ebddae0dd0c247741544be021ee8d1cdc61ff36172328535409cae05bcd84359",
+        "free_vram_mib": 154
+      },
+      {
+        "prompt": 14996,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 2392.7,
+        "ttft_s": 7.9982,
+        "elapsed_s": 10.3684,
+        "output_sha256": "15ee22d1caaa1fdd871fbec2ba8a4c16e9987a4fd3baaddbc7a587087536db3d",
+        "free_vram_mib": 154
+      },
+      {
+        "prompt": 29,
+        "generated": 192,
+        "reused": 0,
+        "decode_ms": 2394.2,
+        "ttft_s": 0.3628,
+        "elapsed_s": 2.7449,
+        "output_sha256": "f5373be048d603603c7c0d283e7bf4167c5230f7b4805f9c64d6f8d8f327ac6a",
+        "free_vram_mib": 154
+      }
+    ]
+  },
+  "newC": {
+    "version": "0.1.84",
+    "ram_gib": 3.31,
+    "slots": 5760,
+    "ready_s": 19.668,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 2868.2,
+        "ttft_s": 0.9177,
+        "elapsed_s": 3.7623,
+        "output_sha256": "aa41bb90ac80980ce1de300c452e43b910e9a7576441edcbb3b16eb9c04a4ef2",
+        "free_vram_mib": 159
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1469.4,
+        "ttft_s": 0.2585,
+        "elapsed_s": 1.7163,
+        "output_sha256": "2d3c66f2866280e8f608cde09c9bc73f527274d27393e9cce4a85797fd7f5631",
+        "free_vram_mib": 159
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1133.7,
+        "ttft_s": 0.204,
+        "elapsed_s": 1.3252,
+        "output_sha256": "70f2637e7a2f40c444382c0ae9728236273019cfd0f379f5d937d6842f7b347c",
+        "free_vram_mib": 159
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1056.3,
+        "ttft_s": 0.2118,
+        "elapsed_s": 1.256,
+        "output_sha256": "ffe2680f9641d92c45d91ba339a0be38fc86ff6d4f835434a0a796632d31e2be",
+        "free_vram_mib": 159
+      }
+    ]
+  },
+  "oldC": {
+    "version": "0.1.75.1",
+    "ram_gib": 3.36,
+    "slots": 5774,
+    "ready_s": 18.842,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 2539.7,
+        "ttft_s": 0.9091,
+        "elapsed_s": 3.4262,
+        "output_sha256": "f0cfa6e2f4988053e23324e0bdf3c6788fed56f6f00dc19460906cdf1f46b3ff",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1450.4,
+        "ttft_s": 0.2664,
+        "elapsed_s": 1.7035,
+        "output_sha256": "4c6f993be9b10d598f5addc8c31053436a411943c5c33589b43aad9904deb2fe",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1135.2,
+        "ttft_s": 0.2123,
+        "elapsed_s": 1.335,
+        "output_sha256": "1a33dd4eaf8eaa1c95b514216afa9dd2e83eaf6c6ed5c5a22d572d8a057589e0",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1057.9,
+        "ttft_s": 0.1971,
+        "elapsed_s": 1.2427,
+        "output_sha256": "5867e70abd61933a970994f1a910c1c6a84a1420b0e939e1d4eaad342ee8aa7d",
+        "free_vram_mib": 170
+      }
+    ]
+  },
+  "oldD": {
+    "version": "0.1.75.1",
+    "ram_gib": 3.37,
+    "slots": 5774,
+    "ready_s": 20.106,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 2780.9,
+        "ttft_s": 0.9133,
+        "elapsed_s": 3.6685,
+        "output_sha256": "172c3c97d3436bf30fe84e220b869c1cca8b733cb036293b0906562c2c009023",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1549.0,
+        "ttft_s": 0.2549,
+        "elapsed_s": 1.793,
+        "output_sha256": "0c7304e24d0df6eef006c61a8254dccd85dc36213c64f64603ae306d54b4d72f",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1257.9,
+        "ttft_s": 0.2142,
+        "elapsed_s": 1.458,
+        "output_sha256": "8fb3f5ac639c78fcb2c23d3455bae10b46841989eb1fa526545d35eacae310bb",
+        "free_vram_mib": 170
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1052.8,
+        "ttft_s": 0.1953,
+        "elapsed_s": 1.2367,
+        "output_sha256": "1ff61a9175a18bd2370b2435c17f8212787638694ba15a8ffdd397b373598ca1",
+        "free_vram_mib": 170
+      }
+    ]
+  },
+  "newD": {
+    "version": "0.1.84",
+    "ram_gib": 3.28,
+    "slots": 5740,
+    "ready_s": 18.774,
+    "requests": [
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 2566.1,
+        "ttft_s": 0.9662,
+        "elapsed_s": 3.5031,
+        "output_sha256": "5f4ea1b51020a0269064a17ca75a3defdc46684096edb4e726c740bfc7756ed6",
+        "free_vram_mib": 201
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1556.6,
+        "ttft_s": 0.2768,
+        "elapsed_s": 1.822,
+        "output_sha256": "103a17f9aaf26caac3b671ea64bb2983f29638d9ebbfb866c98ea3542decb9bd",
+        "free_vram_mib": 201
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1111.2,
+        "ttft_s": 0.2228,
+        "elapsed_s": 1.3196,
+        "output_sha256": "8fb3f5ac639c78fcb2c23d3455bae10b46841989eb1fa526545d35eacae310bb",
+        "free_vram_mib": 201
+      },
+      {
+        "prompt": 29,
+        "generated": 96,
+        "reused": 0,
+        "decode_ms": 1040.8,
+        "ttft_s": 0.1963,
+        "elapsed_s": 1.2254,
+        "output_sha256": "fa8bd532bef2d314e3c3c0bfcba0316d342bdb357e9379bc1594e7fac704f669",
+        "free_vram_mib": 201
+      }
+    ]
+  }
+}
