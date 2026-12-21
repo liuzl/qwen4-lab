@@ -6,7 +6,7 @@ A second worker in our Sparkles fork can take one greedy request while the prima
 
 The dispatcher reserves that worker for one job at a time. We could defer the batched graphs and leave their on-demand construction intact. The next build started **490 MiB lighter**. That exceeded the entire memory regression I had set out to explain.
 
-![At readiness, warmup added 189 MiB on the primary and 167 on the peer. Other changes added 32. Deferring peer batch warmup removed 490.](../benchmarks/sparkles-gb10/upgrade/warmup.png)
+[![At readiness, warmup added 189 MiB on the primary and 167 on the peer. Other changes added 32. Deferring peer batch warmup removed 490.](../benchmarks/sparkles-gb10/upgrade/warmup.svg)](../benchmarks/sparkles-gb10/upgrade/warmup.png)
 
 ## Follow the process across startup
 
@@ -32,7 +32,7 @@ The same upgrade also changed three greedy completions. Each prompt started with
 
 An exact prefix checkpoint on a 3,586-token prompt moved the last prefill chunk from 50 tokens to one. The new core NVFP4 path also changed the arithmetic. We varied both settings. We rejected prefix hits, including hits from a separate radix lookup. Each of the 15 cells below represents three runs in shuffled order.
 
-![Disabling core NVFP4 alone restores one of three outputs. The old tail alone restores two. Together they match all three.](../benchmarks/sparkles-gb10/upgrade/first-token.png)
+[![Disabling core NVFP4 alone restores one of three outputs. The old tail alone restores two. Together they match all three.](../benchmarks/sparkles-gb10/upgrade/first-token.svg)](../benchmarks/sparkles-gb10/upgrade/first-token.png)
 
 The diagnostic build recorded the selected ID, then recomputed the full vocabulary projection from the same hidden vector. Its highest score agreed with the selected ID in all 45 requests. On prompt A the baseline favored ID 16 by 0.310 logit units. The merged build favored ID 17 by 0.208. Restoring both settings reproduced the recorded top five IDs and scores for all three prompts. We kept stable greedy scheduling and disabled the new core NVFP4 prefill path. Other quantized paths, including the KV cache, stayed enabled.
 
@@ -42,7 +42,7 @@ This choice cost some prefill speed. Median elapsed time for the three single-to
 
 The final candidate matched the original solo text digests in 68 requests spanning 1,023 to 16,384 input tokens. They included Chinese inventory records, Python and an English ledger. All 14 prompts had a real prefix hit somewhere in the run. Only **9 of 14** immediate repeats hit. In a second test with 256 output tokens we observed simultaneous execution in all nine pairs. These checks cover returned text and token counts, not every internal token ID.
 
-![Four builds compared by pooled generation rate and idle process memory relative to the baseline.](../benchmarks/sparkles-gb10/upgrade/four-builds.png)
+[![Four builds compared by pooled generation rate and idle process memory relative to the baseline.](../benchmarks/sparkles-gb10/upgrade/four-builds.svg)](../benchmarks/sparkles-gb10/upgrade/four-builds.png)
 
 For the final uninstrumented comparison, two clients each generated seven replies of 320 tokens per window. Twelve synthetic decisions arrived during each window, starting with Clef released. We counted a decision only if its answer and usage matched the reference within five seconds.
 

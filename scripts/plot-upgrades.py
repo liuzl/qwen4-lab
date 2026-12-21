@@ -200,14 +200,19 @@ def matrix():
         ),
     )
 
+    # Hundreds of unchanged cells share one local shape.
+    V.append('<defs><rect id="match" width="26" height="32" rx="4" fill="#DBE3DF"/></defs>')
+
     def cell(x, y, k):
+        if k == "same":
+            V.append(f'<use href="#match" x="{x}" y="{y}"/>')
+            return
         box(
             x,
             y,
             26,
             32,
             {
-                "same": "#DBE3DF",
                 "action": BLUE,
                 "permit": GOLD,
                 "new": RED,

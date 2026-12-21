@@ -25,7 +25,7 @@ The release comparison used [5702916](https://github.com/liuzl/Sparkles/commit/5
 
 The two configurations each matched all 28 mixed outputs and eight arrival-order probes against solo text digests. The speedup was **12.13%**. Each configuration has only two windows. This is a short-run result, with no claim about sustained saturation.
 
-![Median time to first token fell from 1,322 to 56 ms. The largest token gap rose from 157 to 254 ms.](../benchmarks/sparkles-gb10/figures/workers.png)
+[![Median time to first token fell from 1,322 to 56 ms. The largest token gap rose from 157 to 254 ms.](../benchmarks/sparkles-gb10/figures/workers.svg)](../benchmarks/sparkles-gb10/figures/workers.png)
 
 A separate instrumented run reversed the order. Both configurations matched all 36 concurrent outputs token by token. Across the 28 mixed requests per configuration, median time from scheduler enqueue to first generated token fell from **1,322 to 56 ms**. The longest observed gap between generated tokens grew from **157 to 254 ms**. These timings exclude the network. A user can get an earlier start and still encounter a longer pause mid-answer.
 

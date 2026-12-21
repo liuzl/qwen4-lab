@@ -4,7 +4,7 @@
 
 Start with a specific failure your user could notice. A booking assistant that crosses a permission threshold, a missing line in a long document and a slow first response require different evidence. Write down the reference behavior and the release decision before collecting timings.
 
-[![Freeze inputs, compare replays and decisions, test cache, overlap, resources and performance, then rehearse rollback. Investigate failures before release and verify recovery afterwards.](../benchmarks/upgrade-figures/workflow.png)](../benchmarks/upgrade-figures/workflow.png)
+[![Freeze inputs, compare replays and decisions, test cache, overlap, resources and performance, then rehearse rollback. Investigate failures before release and verify recovery afterwards.](../benchmarks/upgrade-figures/workflow.svg)](../benchmarks/upgrade-figures/workflow.png)
 
 ## 1. Freeze the comparison
 

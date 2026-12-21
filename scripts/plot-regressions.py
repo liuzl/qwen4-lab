@@ -44,10 +44,11 @@ def end(path, foot):
     rect(0, 738, 1400, 82, navy)
     txt(62, 790, foot, 26, paper)
     svg = (
-        '<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820">'
+        '<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="820" viewBox="0 0 1400 820">'
         + "".join(v)
         + "</svg>"
     )
+    path.with_name(path.name + ("-zh" if zh else "") + ".svg").write_text(svg + "\n", encoding="utf-8")
     subprocess.run(
         [
             "rsvg-convert",

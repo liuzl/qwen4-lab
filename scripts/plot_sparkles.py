@@ -78,6 +78,7 @@ def save(name, w=1600, h=900):
         + "".join(elements)
         + "</svg>"
     )
+    (OUT / (name + ".svg")).write_text(svg + "\n", encoding="utf-8")
     subprocess.run(
         ["rsvg-convert", "-o", str(OUT / (name + ".png"))],
         input=svg.encode(),

@@ -11,7 +11,7 @@ This matters for regression tests. If you compare two engines by sending the sam
 
 Each generated 320 tokens with EOS ignored. On one GB10, the diagnostic scheduler waited up to 70 ms for the companion. Both prompts entered prefill together. Direct slot reuse and prefix checkpoints were disabled. We ran each order twice with resident PLE and twice with disk PLE. All four order comparisons gave the following one-based positions.
 
-![Verifier paths differed at position 218 and emitted counts at 229. The first token mismatch appeared at position 283.](../benchmarks/sparkles-gb10/figures/token-283.png)
+[![Verifier paths differed at position 218 and emitted counts at 229. The first token mismatch appeared at position 283.](../benchmarks/sparkles-gb10/figures/token-283.svg)](../benchmarks/sparkles-gb10/figures/token-283.png)
 
 | Target position | First observed change |
 |---:|---|

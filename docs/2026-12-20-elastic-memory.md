@@ -4,7 +4,7 @@ The machine had finished every request. The Qwen4-35B-A3B server still occupied 
 
 We moved a large lookup table to disk, reduced prefix snapshots, and released Clef's private device allocations after 60 idle seconds. Qwen4 kept both generation workers available. The process occupied **36.10 GiB at idle** and **59.72 GiB after a decision woke Clef**. That decision took 3.20 seconds.
 
-![GPU process memory fell from 80.13 GiB at idle to 36.10 GiB after release and returned to 59.72 GiB after wake.](../benchmarks/sparkles-gb10/figures/memory.png)
+[![GPU process memory fell from 80.13 GiB at idle to 36.10 GiB after release and returned to 59.72 GiB after wake.](../benchmarks/sparkles-gb10/figures/memory.svg)](../benchmarks/sparkles-gb10/figures/memory.png)
 
 | Observation | Process GPU memory | What was available |
 |---|---:|---|
@@ -29,7 +29,7 @@ The first background loader passed an isolated wake test. With two continuous ge
 
 The revised workers yield for 75 ms after each generation step while restoration is in progress. The decision budget stayed at five seconds. Both mixed windows completed all twelve decisions. The longest took 3.33 seconds. Yielding can produce visible gaps in a stream during a wake.
 
-![The first three decisions missed the deadline in both no-yield windows. All 24 finished within five seconds with yielding.](../benchmarks/sparkles-gb10/figures/deadlines.png)
+[![The first three decisions missed the deadline in both no-yield windows. All 24 finished within five seconds with yielding.](../benchmarks/sparkles-gb10/figures/deadlines.svg)](../benchmarks/sparkles-gb10/figures/deadlines.png)
 
 | Configuration | First window, tok/s | Second window, tok/s | Decisions within budget and matching |
 |---|---:|---:|---:|

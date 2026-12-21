@@ -6,7 +6,7 @@ A simulated booking rule said “strictly below 500.” The fare was exactly 500
 
 The regression was easy to miss. On the first 60 cases, both builds got 49 actions and 52 permission labels right. Both produced two false permits. The [case matrix](../benchmarks/splash-numerical-drift/cases.csv) shows the old pair of errors disappearing and two new ones taking their place.
 
-![False permits moved from cases 55 and 56 to cases 9 and 33. The scoped fix restored the original two.](../benchmarks/splash-numerical-drift/permits.png)
+[![False permits moved from cases 55 and 56 to cases 9 and 33. The scoped fix restored the original two.](../benchmarks/splash-numerical-drift/permits.svg)](../benchmarks/splash-numerical-drift/permits.png)
 
 ## Replaying a build and replacing it answer different questions
 
@@ -22,13 +22,13 @@ We compared buffer digests in separate instrumented builds, then checked the fin
 
 On Apple9 the upper limit for a staged projection had moved from 128 to 192 rows. All three prompts fell inside that interval. Restoring 128 realigned those checkpoints. The same booking case's **action** prompt had 203 rows. Its first difference was at the gated delta network (GDN) branch output. One scenario exercised two kernel paths.
 
-[![Moving the cutoff from 128 to 192 changes the path for 166 rows but leaves 203 on Prefill.](../benchmarks/upgrade-figures/projection.png)](../benchmarks/upgrade-figures/projection.png)
+[![Moving the cutoff from 128 to 192 changes the path for 166 rows but leaves 203 on Prefill.](../benchmarks/upgrade-figures/projection.svg)](../benchmarks/upgrade-figures/projection.png)
 
-![The candidate differed on 14 cases. Old RoPE alone gave 15, sequential GDN alone 11, both 10, then 7 with the projection cutoff and zero with the shorter attention step.](../benchmarks/splash-numerical-drift/paths.png)
+[![The candidate differed on 14 cases. Old RoPE alone gave 15, sequential GDN alone 11, both 10, then 7 with the projection cutoff and zero with the shorter attention step.](../benchmarks/splash-numerical-drift/paths.svg)](../benchmarks/splash-numerical-drift/paths.png)
 
 The highest joint score among these interventions was 47/60 with old RoPE rounding and sequential GDN. For a network timeout with no receipt, that build still chose verify, but its separate permission score rose to 0.5321 and crossed the retry cutoff. We kept the cutoff fixed. The goal was to explain why the decisions moved.
 
-[![Eight configurations across 64 cases. Under old RoPE alone both outputs change for case 63. Red marks new false permits relative to the baseline.](../benchmarks/upgrade-figures/matrix.png)](../benchmarks/upgrade-figures/matrix.png)
+[![Eight configurations across 64 cases. Under old RoPE alone both outputs change for case 63. Red marks new false permits relative to the baseline.](../benchmarks/upgrade-figures/matrix.svg)](../benchmarks/upgrade-figures/matrix.png)
 
 With those two changes and the projection cutoff, the next discrepancy appeared in layer 3. Every active query head, both KV heads' packed codes and their scales had matching 64-bit digests on the three probes. Attention outputs differed. Disabling the single-split reduction shortcut left the answers unchanged. Restoring 16-token steps in sparse attention instead of 32 restored all three. The step width changes how online softmax groups its terms. This experiment cannot assign the effect to one floating-point instruction.
 
