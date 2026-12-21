@@ -4,6 +4,8 @@
 
 Start with a specific failure your user could notice. A booking assistant that crosses a permission threshold, a missing line in a long document and a slow first response require different evidence. Write down the reference behavior and the release decision before collecting timings.
 
+[![Freeze inputs, compare replays and decisions, test cache, overlap, resources and performance, then rehearse rollback. Investigate failures before release and verify recovery afterwards.](../benchmarks/upgrade-figures/workflow.png)](../benchmarks/upgrade-figures/workflow.png)
+
 ## 1. Freeze the comparison
 
 Record the source revision, executable and kernel library hashes, hardware, driver, model shards, tokenizer, template, draft model, precision, cache settings and decoding policy. Compare the **rendered token IDs** and option slots. In a multi-question API, record each subrequest length. A total of 8,777 can describe two separate prompts of 4,407 and 4,370 tokens.

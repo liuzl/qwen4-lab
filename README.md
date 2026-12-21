@@ -18,7 +18,7 @@ Reproducible research on performance, memory efficiency, and inference correctne
 | [Can every replay pass while decisions change?](docs/2026-12-21-numerical-drift.md) | Both builds repeated 64/64 answers. Across versions, 14 decisions changed. The scoped path restored all 64. | [Splash recipe](recipes/splash-190.md) |
 | [How does a 16 GB laptop GPU handle a 256K window?](docs/2026-12-21-laptop-256k.md) | 261,652 input tokens, three ordered markers, 1,653 GPU expert slots released | [Strata recipe](recipes/strata-windows-256k.md) |
 
-[Download the checklist](docs/inference-upgrade-checklist.md) · [Upgrade test guide](docs/inference-regression-methodology.md) · [Score records](benchmarks/splash-numerical-drift/README.md) · [Laptop trials](benchmarks/strata-laptop-256k/README.md)
+[Download the checklist](docs/inference-upgrade-checklist.md) · [Bilingual figure gallery](benchmarks/upgrade-figures/README.md) · [Upgrade test guide](docs/inference-regression-methodology.md) · [Score records](benchmarks/splash-numerical-drift/README.md) · [Laptop trials](benchmarks/strata-laptop-256k/README.md)
 
 ```sh
 python3 -SOB scripts/audit-upgrades.py
