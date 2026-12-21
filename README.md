@@ -15,6 +15,7 @@ Reproducible research on performance, memory efficiency, and inference correctne
 
 | Question | Measured result | Reproduce |
 |---|---|---|
+| [How much room is left on a shared Mac?](benchmarks/splash-headroom/) | Engine budget exceeded 15 GiB while host headroom stayed below 7 GiB. | [121 samples](benchmarks/splash-headroom/samples.csv) |
 | [Can every replay pass while decisions change?](docs/2026-12-21-numerical-drift.md) | Both builds repeated 64/64 answers. Across versions, 14 decisions changed. The scoped path restored all 64. | [Splash recipe](recipes/splash-190.md) |
 | [How does a 16 GB laptop GPU handle a 256K window?](docs/2026-12-21-laptop-256k.md) | 261,652 input tokens, three ordered markers, 1,653 GPU expert slots released | [Strata recipe](recipes/strata-windows-256k.md) |
 

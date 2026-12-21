@@ -27,7 +27,7 @@ The measured **44.03 GiB** idle reduction belongs to the whole configuration. Cl
 
 The first background loader passed an isolated wake test. With two continuous generators it took 6.29 and 6.65 seconds to restore Clef. Three of twelve decisions timed out in each window. Looking only at generation speed would have rewarded a configuration that dropped a quarter of its decision work.
 
-The revised workers yield for 75 ms after each generation step while restoration is in progress. The decision budget stayed at five seconds. Both mixed windows completed all twelve decisions. The longest took 3.33 seconds. Yielding can produce visible gaps in a stream during a wake.
+The 3.20-second request above was a later deployment check. In the earlier isolated trials, the revised workers yielded for 75 ms after each generation step while restoration is in progress. The decision budget stayed at five seconds. The loader took 2.75 and 2.71 seconds, respectively, in the two revised windows. These are recorded loader times. The [audit](../benchmarks/sparkles-gb10/README.md) checks client outcomes separately. Both mixed windows completed all twelve decisions. The longest took 3.33 seconds. Yielding can produce visible gaps in a stream during a wake.
 
 [![The first three decisions missed the deadline in both no-yield windows. All 24 finished within five seconds with yielding.](../benchmarks/sparkles-gb10/figures/deadlines.svg)](../benchmarks/sparkles-gb10/figures/deadlines.png)
 
