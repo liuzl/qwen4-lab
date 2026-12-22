@@ -39,6 +39,10 @@ The 3.20-second request above was a later deployment check. In the earlier isola
 
 The elastic trial used a six-second idle timer to exercise repeated reloads. The 60-second observation above was a separate deployment check. The two passing profiles differ by **10.36%** in mean mixed generation rate. Several settings and the engine revision changed together. This measures the cost of the bundle. It does not isolate storage latency.
 
+## Does the KV cache survive?
+
+In a [22 December follow-up with recorded counters](../benchmarks/sparkles-gb10/kv-wake/), Qwen4 reused 1,077 of 1,098 input tokens on the next chat turn after Clef woke. Clef releases its own KV pool and processes each decision input from scratch even while resident. Only the decision model went to sleep.
+
 ## Choosing a profile
 
 Use resident mode if the next decision has a tight first-request deadline. Consider elastic mode if idle capacity matters more and the application can handle a cold request or retry after admission fails. A cold model can still have warm file pages. Reclaimed pages, slower storage or longer inputs may push a wake past the deadline.

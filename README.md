@@ -31,6 +31,7 @@ python3 -SOB scripts/test_upgrades.py
 | Question | Finding |
 |---|---|
 | [Why did a 388 MiB increase lead to a 490 MiB saving?](docs/2026-12-20-sparkles-warmup.md) | Deferred peer warmup, 45 first-token probes and a [paired replay](benchmarks/sparkles-gb10/upgrade/README.md) |
+| [Does Qwen4 keep its KV cache when Clef sleeps?](benchmarks/sparkles-gb10/kv-wake/) | The next chat turn reused 1,077 of 1,098 input tokens after wake. |
 | [How much memory can an idle dual-model service release?](docs/2026-12-20-elastic-memory.md) | 80.13 to 36.10 GiB at idle, 59.72 GiB after wake |
 | [Can greedy output change with arrival order?](docs/2026-12-20-greedy-determinism.md) | A synchronized probe first diverged at token 283 |
 | [Can two workers preserve the solo path?](docs/2026-12-20-shared-weight-concurrency.md) | 36/36 concurrent sequences matched in a traced run, 12.13% throughput gain in the release run |
