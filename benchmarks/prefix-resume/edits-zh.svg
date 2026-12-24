@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Helvetica Neue, PingFang SC, sans-serif"><title>为什么第二次编辑快得多？</title>
+<rect x="0" y="0" width="1200.00" height="760" rx="0" fill="#fbf8ee"/>
+<rect x="56" y="52" width="34.00" height="10" rx="0" fill="#087669"/>
+<text x="108" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="start">QWEN4   /   LOCAL INFERENCE LAB</text>
+<text x="1144" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="end">SPLASH   ·   M3 MAX</text>
+<text x="56" y="153" font-size="55" fill="#102d33" font-weight="700" text-anchor="start">为什么第二次编辑快得多？</text>
+<text x="56" y="218" font-size="32" fill="#102d33" font-weight="500" text-anchor="start">原版 · 同一段 9,300 token 输入，只改任务编号</text>
+<text x="56" y="306" font-size="37" fill="#102d33" font-weight="700" text-anchor="start">首次输入</text>
+<text x="1144" y="306" font-size="40" fill="#087669" font-weight="700" text-anchor="end">7.156 s</text>
+<rect x="56" y="330" width="1088.00" height="35" rx="0" fill="#dceae6"/>
+<rect x="56" y="330" width="1088.00" height="35" rx="0" fill="#087669"/>
+<text x="56" y="436" font-size="37" fill="#102d33" font-weight="700" text-anchor="start">第一次编辑</text>
+<text x="1144" y="436" font-size="40" fill="#087669" font-weight="700" text-anchor="end">3.987 s</text>
+<rect x="56" y="460" width="1088.00" height="35" rx="0" fill="#dceae6"/>
+<rect x="56" y="460" width="606.12" height="35" rx="0" fill="#087669"/>
+<text x="56" y="566" font-size="37" fill="#102d33" font-weight="700" text-anchor="start">第二次编辑</text>
+<text x="1144" y="566" font-size="40" fill="#087669" font-weight="700" text-anchor="end">0.104 s</text>
+<rect x="56" y="590" width="1088.00" height="35" rx="0" fill="#dceae6"/>
+<rect x="56" y="590" width="15.83" height="35" rx="0" fill="#087669"/>
+<rect x="56" y="655" width="1088.00" height="2" rx="0" fill="#c7d7d1"/>
+<text x="56" y="708" font-size="32" fill="#102d33" font-weight="500" text-anchor="start">从发出请求到首段可见文本。每次编辑各测一次。</text>
+</svg>

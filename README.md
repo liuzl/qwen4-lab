@@ -11,6 +11,10 @@ Reproducible research on performance, memory efficiency, and inference correctne
 > [!NOTE]
 > This repository stores serving recipes, patches, and benchmark scripts/summaries only—no model weights, draft weights, or credentials.
 
+## Prefix recovery · 2026-12-24
+
+[Why a 9,248-token KV match resumed at 4,096](docs/2026-12-24-prefix-resume.md) · [Synthetic traces, offline audit and local replay](benchmarks/prefix-resume/)
+
 ## Inference upgrades · 2026-12-21
 
 | Question | Measured result | Reproduce |

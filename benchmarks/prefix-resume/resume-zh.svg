@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Helvetica Neue, PingFang SC, sans-serif"><title>匹配 9,248 个 token，能从哪里恢复？</title>
+<rect x="0" y="0" width="1200.00" height="760" rx="0" fill="#fbf8ee"/>
+<rect x="56" y="52" width="34.00" height="10" rx="0" fill="#087669"/>
+<text x="108" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="start">QWEN4   /   LOCAL INFERENCE LAB</text>
+<text x="1144" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="end">SPLASH   ·   M3 MAX</text>
+<text x="56" y="153" font-size="55" fill="#102d33" font-weight="700" text-anchor="start">匹配 9,248 个 token，能从哪里恢复？</text>
+<text x="56" y="217" font-size="33" fill="#102d33" font-weight="500" text-anchor="start">同一段前缀，首次修改末尾时比较两种策略</text>
+<text x="56" y="297" font-size="37" fill="#102d33" font-weight="700" text-anchor="start">原版</text>
+<text x="1144" y="297" font-size="37" fill="#087669" font-weight="700" text-anchor="end">从 4,096 恢复</text>
+<rect x="56" y="321" width="1088.00" height="52" rx="0" fill="#b74021"/>
+<rect x="56" y="321" width="481.88" height="52" rx="0" fill="#087669"/>
+<text x="56" y="422" font-size="31" fill="#b74021" font-weight="600" text-anchor="start">重复计算</text>
+<text x="1144" y="422" font-size="37" fill="#b74021" font-weight="700" text-anchor="end">5,152 tokens</text>
+<text x="56" y="489" font-size="37" fill="#102d33" font-weight="700" text-anchor="start">增加状态点</text>
+<text x="1144" y="489" font-size="37" fill="#087669" font-weight="700" text-anchor="end">从 9,216 恢复</text>
+<rect x="56" y="513" width="1088.00" height="52" rx="0" fill="#b74021"/>
+<rect x="56" y="513" width="1084.24" height="52" rx="0" fill="#087669"/>
+<text x="56" y="614" font-size="31" fill="#b74021" font-weight="600" text-anchor="start">重复计算</text>
+<text x="1144" y="614" font-size="37" fill="#b74021" font-weight="700" text-anchor="end">32 tokens</text>
+<rect x="56" y="655" width="1088.00" height="2" rx="0" fill="#c7d7d1"/>
+<text x="56" y="708" font-size="32" fill="#102d33" font-weight="500" text-anchor="start">仅画出匹配的前缀。两组还需处理末尾 52 个 token。</text>
+</svg>
