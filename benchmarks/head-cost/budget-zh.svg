@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Helvetica Neue, PingFang SC, sans-serif"><title>我差点重写的 7 毫秒</title>
+<rect x="0.00" y="0" width="1200.00" height="760" rx="0" fill="#fbf8ee"/>
+<rect x="56.00" y="52" width="34.00" height="10" rx="0" fill="#087669"/>
+<text x="108" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="start">QWEN4   /   LOCAL INFERENCE LAB</text>
+<text x="1144" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="end">CLEF-2   ·   M3 MAX</text>
+<text x="56" y="152" font-size="52" fill="#112f35" font-weight="700" text-anchor="start">我差点重写的 7 毫秒</text>
+<text x="56" y="212" font-size="32" fill="#536772" font-weight="500" text-anchor="start">64 个短请求   /   301–336 token   /   2 GiB 专家缓存</text>
+<rect x="56.00" y="264" width="1088.00" height="52" rx="0" fill="#d6e3e0"/>
+<rect x="56.00" y="264" width="12.54" height="52" rx="0" fill="#b74021"/>
+<rect x="61.00" y="317" width="3.00" height="38" rx="0" fill="#b74021"/>
+<text x="57" y="407" font-size="68" fill="#b74021" font-weight="700" text-anchor="start">1.15%</text>
+<text x="304" y="387" font-size="36" fill="#112f35" font-weight="600" text-anchor="start">文件交接和联合头合计占比</text>
+<rect x="56.00" y="472" width="342.00" height="133" rx="12" fill="#e6eeea"/>
+<text x="78" y="518" font-size="32" fill="#536772" font-weight="500" text-anchor="start">文件交接</text>
+<text x="78" y="579" font-size="44" fill="#087669" font-weight="700" text-anchor="start">1.02 ms</text>
+<rect x="426.00" y="472" width="342.00" height="133" rx="12" fill="#e6eeea"/>
+<text x="448" y="518" font-size="32" fill="#536772" font-weight="500" text-anchor="start">MLX 联合头</text>
+<text x="448" y="579" font-size="44" fill="#087669" font-weight="700" text-anchor="start">7.20 ms</text>
+<rect x="796.00" y="472" width="342.00" height="133" rx="12" fill="#e6eeea"/>
+<text x="818" y="518" font-size="32" fill="#536772" font-weight="500" text-anchor="start">端到端</text>
+<text x="818" y="579" font-size="44" fill="#112f35" font-weight="700" text-anchor="start">729.79 ms</text>
+<text x="56" y="686" font-size="32" fill="#536772" font-weight="500" text-anchor="start">各项分别取中位数。占比先逐条计算，再取中位数。</text>
+<text x="56" y="726" font-size="30" fill="#536772" font-weight="500" text-anchor="start">灰色部分为其余请求时间。</text>
+</svg>

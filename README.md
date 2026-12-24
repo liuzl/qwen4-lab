@@ -11,6 +11,10 @@ Reproducible research on performance, memory efficiency, and inference correctne
 > [!NOTE]
 > This repository stores serving recipes, patches, and benchmark scripts/summaries only—no model weights, draft weights, or credentials.
 
+## Decision head timing · 2026-12-24
+
+[How much latency could a rewrite remove?](docs/2026-12-24-head-cost.md) · [144 request timings, synthetic transfer test and offline audit](benchmarks/head-cost/)
+
 ## Expert read-ahead · 2026-12-24
 
 [Read order and the cost of prefetching](docs/2026-12-24-expert-order.md) · [308 measurements, paired audit and charts](benchmarks/expert-order/)
