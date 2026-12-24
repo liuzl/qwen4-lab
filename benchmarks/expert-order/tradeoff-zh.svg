@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Helvetica Neue, PingFang SC, sans-serif"><title>读得更少，有时反而更慢</title>
+<rect x="0.00" y="0" width="1200.00" height="760" rx="0" fill="#fbf8ee"/>
+<rect x="56.00" y="52" width="34.00" height="10" rx="0" fill="#087669"/>
+<text x="108" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="start">QWEN4   /   LOCAL INFERENCE LAB</text>
+<text x="1144" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="end">CLEF-2   ·   M3 MAX</text>
+<text x="56" y="152" font-size="52" fill="#112f35" font-weight="700" text-anchor="start">读得更少，有时反而更慢</text>
+<text x="56" y="218" font-size="31" fill="#112f35" font-weight="500" text-anchor="start">预计算排序，尚未限长   /   与按编号读取逐题配对</text>
+<text x="450" y="294" font-size="30" fill="#536772" font-weight="600" text-anchor="middle">减少量</text>
+<text x="794" y="294" font-size="29" fill="#536772" font-weight="600" text-anchor="middle">0</text>
+<text x="1026" y="294" font-size="30" fill="#536772" font-weight="600" text-anchor="middle">增加量</text>
+<text x="56" y="376" font-size="36" fill="#112f35" font-weight="700" text-anchor="start">短输入</text>
+<text x="56" y="422" font-size="28" fill="#536772" font-weight="500" text-anchor="start">48 对</text>
+<text x="218" y="376" font-size="32" fill="#112f35" font-weight="500" text-anchor="start">读取量</text>
+<rect x="518.92" y="348" width="275.08" height="32" rx="3" fill="#087669"/>
+<text x="509" y="376" font-size="31" fill="#087669" font-weight="700" text-anchor="end">-13.10%</text>
+<text x="218" y="431" font-size="32" fill="#112f35" font-weight="500" text-anchor="start">耗时</text>
+<rect x="677.30" y="403" width="116.70" height="32" rx="3" fill="#087669"/>
+<text x="667" y="431" font-size="31" fill="#087669" font-weight="700" text-anchor="end">-5.56%</text>
+<text x="56" y="542" font-size="36" fill="#112f35" font-weight="700" text-anchor="start">长输入</text>
+<text x="56" y="588" font-size="28" fill="#536772" font-weight="500" text-anchor="start">8 对</text>
+<text x="218" y="542" font-size="32" fill="#112f35" font-weight="500" text-anchor="start">读取量</text>
+<rect x="638.20" y="514" width="155.80" height="32" rx="3" fill="#087669"/>
+<text x="628" y="542" font-size="31" fill="#087669" font-weight="700" text-anchor="end">-7.42%</text>
+<text x="218" y="597" font-size="32" fill="#112f35" font-weight="500" text-anchor="start">耗时</text>
+<rect x="794.00" y="569" width="174.14" height="32" rx="3" fill="#b74021"/>
+<text x="978" y="597" font-size="31" fill="#b74021" font-weight="700" text-anchor="start">+8.29%</text>
+<rect x="793.00" y="312" width="2.00" height="312" rx="0" fill="#536772"/>
+<rect x="56.00" y="658" width="1088.00" height="2" rx="0" fill="#c7d7d1"/>
+<text x="56" y="714" font-size="31" fill="#536772" font-weight="500" text-anchor="start">逻辑读取量与端到端耗时相对变化的中位数。</text>
+</svg>

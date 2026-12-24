@@ -11,6 +11,10 @@ Reproducible research on performance, memory efficiency, and inference correctne
 > [!NOTE]
 > This repository stores serving recipes, patches, and benchmark scripts/summaries only—no model weights, draft weights, or credentials.
 
+## Expert read-ahead · 2026-12-24
+
+[Read order and the cost of prefetching](docs/2026-12-24-expert-order.md) · [308 measurements, paired audit and charts](benchmarks/expert-order/)
+
 ## Prefix recovery · 2026-12-24
 
 [Why a 9,248-token KV match resumed at 4,096](docs/2026-12-24-prefix-resume.md) · [Synthetic traces, offline audit and local replay](benchmarks/prefix-resume/)

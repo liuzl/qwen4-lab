@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760" font-family="Helvetica Neue, PingFang SC, sans-serif"><title>How many prefetched experts were used?</title>
+<rect x="0.00" y="0" width="1200.00" height="760" rx="0" fill="#fbf8ee"/>
+<rect x="56.00" y="52" width="34.00" height="10" rx="0" fill="#087669"/>
+<text x="108" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="start">QWEN4   /   LOCAL INFERENCE LAB</text>
+<text x="1144" y="66" font-size="25" fill="#087669" font-weight="700" text-anchor="end">CLEF-2   ·   M3 MAX</text>
+<text x="56" y="152" font-size="52" fill="#112f35" font-weight="700" text-anchor="start">How many prefetched experts were used?</text>
+<text x="56" y="217" font-size="32" fill="#112f35" font-weight="500" text-anchor="start">2 GiB expert cache    /    936 slots    /    24 held-out prompts</text>
+<text x="56" y="308" font-size="36" fill="#112f35" font-weight="600" text-anchor="start">Expert ID</text>
+<rect x="373.00" y="275" width="596.00" height="38" rx="4" fill="#dceae6"/>
+<rect x="373.00" y="275" width="367.63" height="38" rx="4" fill="#536772"/>
+<text x="1144" y="308" font-size="39" fill="#536772" font-weight="700" text-anchor="end">61.68%</text>
+<text x="56" y="421" font-size="36" fill="#112f35" font-weight="600" text-anchor="start">Two bands</text>
+<rect x="373.00" y="388" width="596.00" height="38" rx="4" fill="#dceae6"/>
+<rect x="373.00" y="388" width="518.39" height="38" rx="4" fill="#407a83"/>
+<text x="1144" y="421" font-size="39" fill="#407a83" font-weight="700" text-anchor="end">86.98%</text>
+<text x="56" y="534" font-size="36" fill="#112f35" font-weight="600" text-anchor="start">Frequency rank</text>
+<rect x="373.00" y="501" width="596.00" height="38" rx="4" fill="#dceae6"/>
+<rect x="373.00" y="501" width="544.71" height="38" rx="4" fill="#087669"/>
+<text x="1144" y="534" font-size="39" fill="#087669" font-weight="700" text-anchor="end">91.39%</text>
+<rect x="56.00" y="606" width="1088.00" height="2" rx="0" fill="#c7d7d1"/>
+<text x="56" y="668" font-size="36" fill="#087669" font-weight="700" text-anchor="start">Resident hit rate stayed near 9.4%.</text>
+<text x="56" y="719" font-size="30" fill="#536772" font-weight="500" text-anchor="start">Median share of completed prefetches used, per request.</text>
+</svg>
