@@ -15,7 +15,7 @@ Reproducible research on performance, memory efficiency, and inference correctne
 
 [共享上下文中联合提问与逐题提问的准确性和成本](docs/2026-12-26-qwen4-state-decisions-zh.md)
 
-Build the PDF from the Markdown and its adjacent PNG with `uv run --with pymupdf --with playwright python scripts/render-state-decisions.py` (macOS with Pandoc, Google Chrome, Songti SC and PingFang SC). The script writes the PDF to `artifacts/` locally.
+Build the PDF from the Markdown and its adjacent PNG with `python3 scripts/render-state-decisions.py`. The renderer uses Weavon’s embedded PDF engine (tested with 0.3.1 on macOS), Python’s standard library, and the Songti SC, Times New Roman and Arial Unicode fonts. The script checks pagination, the figure and Songti font faces before replacing the local PDF in `artifacts/`.
 
 [Joint vs separate decisions across 16 truth combinations](benchmarks/context-selection-v2/README.md) · [1,440 responses](benchmarks/context-selection-v2/requests.jsonl.gz) · [Paired audit](benchmarks/context-selection-v2/audit.py)
 
