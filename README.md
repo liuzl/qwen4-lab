@@ -11,6 +11,10 @@ Reproducible research on performance, memory efficiency, and inference correctne
 > [!NOTE]
 > This repository stores serving recipes, patches, and benchmark scripts/summaries only—no model weights, draft weights, or credentials.
 
+## Context selection on Strata · 2026-12-26
+
+[Can a 1,536-token excerpt preserve a revoked permission?](benchmarks/context-selection/README.md) · [Paired requests](benchmarks/context-selection/paired.jsonl) · [Offline audit](benchmarks/context-selection/audit.py)
+
 ## Decision head timing · 2026-12-24
 
 [How much latency could a rewrite remove?](docs/2026-12-24-head-cost.md) · [144 request timings, synthetic transfer test and offline audit](benchmarks/head-cost/)

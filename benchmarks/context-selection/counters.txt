@@ -1,0 +1,73 @@
+strata generate: elastic K/V: 16384 of 262144 cells in VRAM (0.21 of 2.84 GiB); the expert cache (5732 slots) gives the K/V room below slot 4412 as the context grows
+strata serve: prompt 1648 tokens = 0 reused + 1648 read in 1965 ms (838.6 tok/s), 5 generated in 965 ms (5.2 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 1342 hits this request; since the start RAM 0 blobs, files 3053 blobs 22123.9 MB read (the GGUF in place)
+strata serve: prompt 1627 tokens = 0 reused + 1627 read in 1974 ms (824.3 tok/s), 5 generated in 404 ms (12.4 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 1862 hits this request; since the start RAM 0 blobs, files 4022 blobs 31936.9 MB read (the GGUF in place)
+strata serve: prompt 15742 tokens = 0 reused + 15742 read in 7600 ms (2071.2 tok/s), 5 generated in 151 ms (33.2 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1501 hits this request; since the start RAM 0 blobs, files 5420 blobs 53973.9 MB read (the GGUF in place)
+strata serve: prompt 1639 tokens = 0 reused + 1639 read in 1977 ms (829.2 tok/s), 5 generated in 195 ms (25.6 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2087 hits this request; since the start RAM 0 blobs, files 6085 blobs 63543.2 MB read (the GGUF in place)
+strata serve: prompt 15742 tokens = 0 reused + 15742 read in 7743 ms (2033.1 tok/s), 5 generated in 128 ms (39.0 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1564 hits this request; since the start RAM 0 blobs, files 7430 blobs 85527.4 MB read (the GGUF in place)
+strata serve: prompt 15737 tokens = 0 reused + 15737 read in 7737 ms (2034.0 tok/s), 5 generated in 91 ms (55.1 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1543 hits this request; since the start RAM 0 blobs, files 8770 blobs 107506.4 MB read (the GGUF in place)
+strata serve: prompt 1634 tokens = 0 reused + 1634 read in 2015 ms (810.9 tok/s), 5 generated in 152 ms (33.0 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2157 hits this request; since the start RAM 0 blobs, files 9358 blobs 116956.5 MB read (the GGUF in place)
+strata serve: prompt 1622 tokens = 0 reused + 1622 read in 2040 ms (795.3 tok/s), 5 generated in 85 ms (58.6 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1565 hits this request; since the start RAM 0 blobs, files 9893 blobs 126355.4 MB read (the GGUF in place)
+strata serve: prompt 15737 tokens = 0 reused + 15737 read in 7758 ms (2028.6 tok/s), 5 generated in 64 ms (78.3 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1574 hits this request; since the start RAM 0 blobs, files 11198 blobs 148285.0 MB read (the GGUF in place)
+strata serve: prompt 1648 tokens = 0 reused + 1648 read in 2029 ms (812.2 tok/s), 5 generated in 124 ms (40.5 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2193 hits this request; since the start RAM 0 blobs, files 11734 blobs 157689.1 MB read (the GGUF in place)
+strata serve: prompt 1644 tokens = 0 reused + 1644 read in 2041 ms (805.6 tok/s), 5 generated in 172 ms (29.1 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2126 hits this request; since the start RAM 0 blobs, files 12335 blobs 167180.0 MB read (the GGUF in place)
+strata serve: prompt 1609 tokens = 0 reused + 1609 read in 2042 ms (788.0 tok/s), 5 generated in 150 ms (33.2 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2175 hits this request; since the start RAM 0 blobs, files 12890 blobs 176614.7 MB read (the GGUF in place)
+strata: K/V grown to 65536 cells (0.73 GiB); the expert cache gave 326 slots for it, 326 hotter experts moved to colder ones' slots (5406 of 5732 slots hold experts)
+strata serve: prompt 64862 tokens = 0 reused + 64862 read in 28981 ms (2238.1 tok/s), 5 generated in 101 ms (49.3 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1570 hits this request; since the start RAM 0 blobs, files 14254 blobs 262665.1 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 326 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1620 tokens = 0 reused + 1620 read in 2449 ms (661.5 tok/s), 5 generated in 132 ms (37.8 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2200 hits this request; since the start RAM 0 blobs, files 15120 blobs 272604.2 MB read (the GGUF in place)
+strata: K/V grown to 65536 cells (0.73 GiB); the expert cache gave 380 slots for it, 380 hotter experts moved to colder ones' slots (5352 of 5732 slots hold experts)
+strata serve: prompt 64862 tokens = 0 reused + 64862 read in 29229 ms (2219.1 tok/s), 5 generated in 63 ms (79.6 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1574 hits this request; since the start RAM 0 blobs, files 16458 blobs 359344.8 MB read (the GGUF in place)
+strata serve: prompt 64857 tokens = 0 reused + 64857 read in 29119 ms (2227.3 tok/s), 5 generated in 77 ms (64.8 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1572 hits this request; since the start RAM 0 blobs, files 17805 blobs 446100.7 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 380 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1615 tokens = 0 reused + 1615 read in 2542 ms (635.2 tok/s), 5 generated in 52 ms (96.3 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1585 hits this request; since the start RAM 0 blobs, files 18683 blobs 456087.4 MB read (the GGUF in place)
+strata serve: prompt 1604 tokens = 0 reused + 1604 read in 2056 ms (780.0 tok/s), 5 generated in 90 ms (55.8 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2204 hits this request; since the start RAM 0 blobs, files 19204 blobs 465469.3 MB read (the GGUF in place)
+strata: K/V grown to 65536 cells (0.73 GiB); the expert cache gave 380 slots for it, 380 hotter experts moved to colder ones' slots (5352 of 5732 slots hold experts)
+strata serve: prompt 64857 tokens = 0 reused + 64857 read in 29282 ms (2214.9 tok/s), 5 generated in 81 ms (61.7 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1586 hits this request; since the start RAM 0 blobs, files 20537 blobs 552203.1 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 380 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1644 tokens = 0 reused + 1644 read in 2541 ms (647.0 tok/s), 5 generated in 123 ms (40.6 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2181 hits this request; since the start RAM 0 blobs, files 21464 blobs 562264.8 MB read (the GGUF in place)
+strata serve: prompt 1644 tokens = 0 reused + 1644 read in 2114 ms (777.5 tok/s), 5 generated in 97 ms (51.5 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2204 hits this request; since the start RAM 0 blobs, files 21991 blobs 571639.9 MB read (the GGUF in place)
+strata serve: prompt 1636 tokens = 0 reused + 1636 read in 2139 ms (765.0 tok/s), 5 generated in 74 ms (68.0 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2217 hits this request; since the start RAM 0 blobs, files 22497 blobs 580996.2 MB read (the GGUF in place)
+strata: K/V grown to 262144 cells (2.84 GiB); the expert cache gave 1707 slots for it, 473 hotter experts moved to colder ones' slots (4025 of 5732 slots hold experts)
+strata serve: prompt 261474 tokens = 0 reused + 261474 read in 137664 ms (1899.4 tok/s), 5 generated in 86 ms (58.0 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1564 hits this request; since the start RAM 0 blobs, files 23852 blobs 994043.9 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 1707 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1592 tokens = 0 reused + 1592 read in 4340 ms (366.8 tok/s), 5 generated in 103 ms (48.4 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2222 hits this request; since the start RAM 0 blobs, files 26061 blobs 1006305.4 MB read (the GGUF in place)
+strata: K/V grown to 262144 cells (2.84 GiB); the expert cache gave 1707 slots for it, 198 hotter experts moved to colder ones' slots (4025 of 5732 slots hold experts)
+strata serve: prompt 261474 tokens = 0 reused + 261474 read in 137753 ms (1898.1 tok/s), 5 generated in 85 ms (59.0 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1576 hits this request; since the start RAM 0 blobs, files 27413 blobs 1419337.8 MB read (the GGUF in place)
+strata serve: prompt 261469 tokens = 0 reused + 261469 read in 138801 ms (1883.8 tok/s), 5 generated in 69 ms (72.3 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1580 hits this request; since the start RAM 0 blobs, files 28756 blobs 1832360.0 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 1707 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1643 tokens = 0 reused + 1643 read in 4304 ms (381.7 tok/s), 5 generated in 82 ms (61.1 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1582 hits this request; since the start RAM 0 blobs, files 30962 blobs 1844618.1 MB read (the GGUF in place)
+strata serve: prompt 1631 tokens = 0 reused + 1631 read in 2095 ms (778.3 tok/s), 5 generated in 55 ms (90.7 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1585 hits this request; since the start RAM 0 blobs, files 31459 blobs 1853964.2 MB read (the GGUF in place)
+strata: K/V grown to 262144 cells (2.84 GiB); the expert cache gave 1707 slots for it, 190 hotter experts moved to colder ones' slots (4025 of 5732 slots hold experts)
+strata serve: prompt 261469 tokens = 0 reused + 261469 read in 138327 ms (1890.2 tok/s), 5 generated in 60 ms (83.9 tok/s), drafts accepted 2 of 2, 0 checkpoints
+strata serve: expert tiers: GPU 1589 hits this request; since the start RAM 0 blobs, files 32794 blobs 2266972.7 MB read (the GGUF in place)
+strata: K/V trimmed to 8192 cells; 1707 slots back to the expert cache, refilled from the profile
+strata serve: prompt 1644 tokens = 0 reused + 1644 read in 4276 ms (384.4 tok/s), 5 generated in 74 ms (67.9 tok/s), drafts accepted 1 of 3, 0 checkpoints
+strata serve: expert tiers: GPU 2218 hits this request; since the start RAM 0 blobs, files 35006 blobs 2279237.6 MB read (the GGUF in place)
