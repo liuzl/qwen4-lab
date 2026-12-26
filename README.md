@@ -13,6 +13,8 @@ Reproducible research on performance, memory efficiency, and inference correctne
 
 ## Context selection on Strata · 2026-12-26
 
+[Joint vs separate decisions across 16 truth combinations](benchmarks/context-selection-v2/README.md) · [1,440 responses](benchmarks/context-selection-v2/requests.jsonl.gz) · [Paired audit](benchmarks/context-selection-v2/audit.py)
+
 [Can a 1,536-token excerpt preserve a revoked permission?](benchmarks/context-selection/README.md) · [Paired requests](benchmarks/context-selection/paired.jsonl) · [Offline audit](benchmarks/context-selection/audit.py)
 
 ## Decision head timing · 2026-12-24
