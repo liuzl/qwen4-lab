@@ -1,0 +1,170 @@
+@page {
+    size: A4;
+    margin: 0;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    color: #192b39;
+    font: 11pt/1.78 "Songti SC",serif;
+}
+
+section {
+    height: 296.8mm;
+    padding: 23mm 21mm 21mm;
+    position: relative;
+    break-after: page;
+}
+
+section:last-child {
+    break-after: auto;
+}
+
+header,footer {
+    position: absolute;
+    left: 21mm;
+    right: 21mm;
+    display: flex;
+    justify-content: space-between;
+    color: #376369;
+    font: 9pt "PingFang SC";
+    letter-spacing: .45pt;
+}
+
+header {
+    top: 11mm;
+    border-bottom: .7pt solid #267773;
+    padding-bottom: 5pt;
+}
+
+footer {
+    bottom: 10mm;
+    border-top: .5pt solid #bacdce;
+    padding-top: 5pt;
+}
+
+h1,h2,h3,strong {
+    font-family: "PingFang SC";
+    font-weight: 600;
+}
+
+h1 {
+    font-size: 18.5pt;
+    margin: 12pt 0 0;
+    letter-spacing: .3pt;
+}
+
+h1+p {
+    font-size: 12pt;
+    margin: 1pt 0;
+    color: #286964;
+}
+
+h1+p+p {
+    font: 9pt "PingFang SC";
+    color: #566774;
+    margin-bottom: 22pt;
+}
+
+h2 {
+    font-size: 16pt;
+    margin: 14pt 0 6pt;
+    color: #124449;
+}
+
+h2:first-child {
+    margin-top: 0;
+}
+
+h3 {
+    font-size: 12pt;
+    color: #176764;
+    margin: 11pt 0 4pt;
+}
+
+p {
+    margin: 6pt 0;
+    text-align: justify;
+}
+
+p:has(>strong:first-child) {
+    font-size: 10pt;
+    color: #255055;
+}
+
+table {
+    width: 100%;
+    font: 10pt/1.5 "PingFang SC";
+    border-collapse: collapse;
+    margin: 9pt 0 12pt;
+    border-block: 1pt solid #296865;
+    font-variant-numeric: tabular-nums;
+}
+
+colgroup {
+    display: none;
+}
+
+td,th {
+    padding: 4pt 5pt;
+    border-bottom: .4pt solid #cbd8da;
+}
+
+th {
+    background: #e8f2f1;
+    color: #174a4a;
+}
+
+img {
+    width: 100%;
+    display: block;
+}
+
+code {
+    font: 9pt Menlo;
+}
+
+pre {
+    white-space: pre-wrap;
+    background: #f2f6f6;
+    border-left: 2pt solid #35837b;
+    padding: 7pt 9pt;
+    line-height: 1.35;
+    margin: 6pt 0;
+}
+
+pre code {
+    font: 8.7pt/1.35 Menlo;
+}
+
+.refs {
+    font: 9.2pt/1.3 "Times New Roman";
+    text-align: left;
+    padding-left: 13pt;
+    text-indent: -13pt;
+    margin: 4pt 0;
+}
+
+sub {
+    line-height: 0;
+}
+
+main {
+    font-size: 11.4pt;
+    line-height: 1.78125;
+}
+
+/* The bibliography and prompt appendix have denser typesetting. */
+main:has(.refs) {
+    font-size: 10.4pt;
+    line-height: 1.625;
+}
+
+main:has(pre code.language-python), main:has(pre.python) {
+    font-size: 10pt;
+    line-height: 1.5625;
+}

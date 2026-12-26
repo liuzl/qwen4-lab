@@ -13,6 +13,10 @@ Reproducible research on performance, memory efficiency, and inference correctne
 
 ## Context selection on Strata · 2026-12-26
 
+[共享上下文中联合提问与逐题提问的准确性和成本](docs/2026-12-26-qwen4-state-decisions-zh.md)
+
+Build the PDF from the Markdown and its adjacent PNG with `uv run --with pymupdf --with playwright python scripts/render-state-decisions.py` (macOS with Pandoc, Google Chrome, Songti SC and PingFang SC). The script writes the PDF to `artifacts/` locally.
+
 [Joint vs separate decisions across 16 truth combinations](benchmarks/context-selection-v2/README.md) · [1,440 responses](benchmarks/context-selection-v2/requests.jsonl.gz) · [Paired audit](benchmarks/context-selection-v2/audit.py)
 
 [Can a 1,536-token excerpt preserve a revoked permission?](benchmarks/context-selection/README.md) · [Paired requests](benchmarks/context-selection/paired.jsonl) · [Offline audit](benchmarks/context-selection/audit.py)
